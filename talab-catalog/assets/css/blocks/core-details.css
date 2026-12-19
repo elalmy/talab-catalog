@@ -1,0 +1,59 @@
+/* Talab Catalog — Per-block CSS: core/details (FAQ & spec accordion) */
+.wp-block-details {
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--outline);
+	border-radius: 12px;
+	padding: 0.95rem 1.2rem;
+	margin-block-end: 0.7rem;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wp-block-details[open] {
+	border-color: var(--wp--preset--color--primary);
+	box-shadow: var(--wp--preset--shadow--card);
+}
+
+.wp-block-details summary {
+	cursor: pointer;
+	list-style: none;
+	font-weight: 700;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	min-height: 36px;
+	color: var(--wp--preset--color--contrast);
+}
+
+.wp-block-details summary::-webkit-details-marker {
+	display: none;
+}
+
+.wp-block-details summary::after {
+	content: "+";
+	flex-shrink: 0;
+	width: 28px;
+	height: 28px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--primary-dark);
+	font-weight: 800;
+	font-size: 1.1rem;
+	line-height: 1;
+}
+
+.wp-block-details[open] summary::after {
+	content: "\2212";
+	background-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+}
+
+.wp-block-details > :not(summary) {
+	margin-block-start: 0.8rem;
+	padding-block-start: 0.8rem;
+	border-top: 1px solid var(--wp--preset--color--outline);
+	color: var(--wp--preset--color--muted);
+}

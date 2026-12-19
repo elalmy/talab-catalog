@@ -1,0 +1,56 @@
+/* Talab Catalog — Per-block CSS: core/search (prominent SKU & part search) */
+.wp-block-search__inside-wrapper {
+	border: 1.5px solid var(--wp--preset--color--outline);
+	border-radius: 12px;
+	background-color: var(--wp--preset--color--base);
+	padding: 4px;
+	gap: 6px;
+}
+
+.wp-block-search__inside-wrapper:focus-within {
+	border-color: var(--wp--preset--color--secondary);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--wp--preset--color--secondary) 18%, transparent);
+}
+
+.wp-block-search__input {
+	min-height: 46px;
+	padding-inline: 0.9rem;
+	border: 0;
+	background: transparent;
+	color: var(--wp--preset--color--contrast);
+	font-family: inherit;
+	font-size: 1rem;
+	width: 100%;
+	min-width: 0;
+}
+
+.wp-block-search__input:focus {
+	outline: none;
+}
+
+.wp-block-search__button {
+	min-height: 46px;
+	padding-inline: 1.4rem;
+	border-radius: 9px;
+	font-weight: 700;
+	margin: 0;
+	flex-shrink: 0;
+}
+
+.wp-block-search__label {
+	font-weight: 700;
+	font-size: 0.9rem;
+	margin-block-end: 0.4rem;
+	display: block;
+}
+
+@media (max-width: 480px) {
+	.wp-block-search__button-inside .wp-block-search__inside-wrapper,
+	.wp-block-search__button-outside .wp-block-search__inside-wrapper {
+		flex-wrap: wrap;
+	}
+
+	.wp-block-search__button {
+		width: 100%;
+	}
+}

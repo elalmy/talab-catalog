@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Warm terracotta (decor and kitchens)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Base background", "color": "#FDFBF9" },
+				{ "slug": "surface", "name": "Card surface", "color": "#F5EFEA" },
+				{ "slug": "contrast", "name": "Main text", "color": "#241A15" },
+				{ "slug": "muted", "name": "Secondary text", "color": "#5F4F47" },
+				{ "slug": "outline", "name": "Borders and dividers", "color": "#E4D7CE" },
+				{ "slug": "primary", "name": "Primary color (brand)", "color": "#7C3A21" },
+				{ "slug": "primary-dark", "name": "Primary color on hover", "color": "#5D2916" },
+				{ "slug": "secondary", "name": "Secondary highlight", "color": "#2E5A4C" },
+				{ "slug": "accent", "name": "Soft accent tint", "color": "#F2E5DC" },
+				{ "slug": "danger", "name": "Alert and unavailable", "color": "#B42318" }
+			]
+		}
+	}
+}

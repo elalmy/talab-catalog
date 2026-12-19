@@ -1,0 +1,24 @@
+/*
+ * Talab Catalog — RTL Stylesheet
+ * Core spacing, borders, and alignment rely on CSS logical properties.
+ * This file contains explicit RTL overrides where needed.
+ */
+
+body {
+	direction: rtl;
+	unicode-bidi: embed;
+}
+
+.woocommerce .star-rating {
+	direction: ltr;
+}
+
+.woocommerce div.product form.cart .variations td.label {
+	text-align: right;
+	padding-inline-end: 0.75rem;
+}
+
+.wp-block-table th,
+.wp-block-table td {
+	text-align: right;
+}

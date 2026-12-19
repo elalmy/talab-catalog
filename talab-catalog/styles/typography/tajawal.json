@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Tajawal (calm, for furniture and showrooms)",
+	"slug": "tajawal",
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--tajawal)"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--tajawal)",
+					"fontWeight": "700"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--tajawal)"
+				}
+			}
+		}
+	}
+}

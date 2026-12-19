@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Dark showroom (dark mode)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Base background", "color": "#0D1117" },
+				{ "slug": "surface", "name": "Card surface", "color": "#161D27" },
+				{ "slug": "contrast", "name": "Main text", "color": "#F3F5F8" },
+				{ "slug": "muted", "name": "Secondary text", "color": "#A8B3C2" },
+				{ "slug": "outline", "name": "Borders and dividers", "color": "#2A3544" },
+				{ "slug": "primary", "name": "Primary color (brand)", "color": "#F59E0B" },
+				{ "slug": "primary-dark", "name": "Primary color on hover", "color": "#FBBF24" },
+				{ "slug": "secondary", "name": "Secondary highlight", "color": "#38BDF8" },
+				{ "slug": "accent", "name": "Soft accent tint", "color": "#1E2836" },
+				{ "slug": "danger", "name": "Alert and unavailable", "color": "#F87171" }
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--primary)",
+					"text": "var(--wp--preset--color--base)"
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--primary-dark)",
+						"text": "var(--wp--preset--color--base)"
+					}
+				}
+			}
+		}
+	}
+}

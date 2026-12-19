@@ -1,0 +1,14 @@
+# Normalise line endings.
+* text=auto eol=lf
+
+# Keep development and external files out of git export archives.
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/README.md export-ignore
+/CHANGELOG.md export-ignore
+/docs export-ignore
+/sample-data export-ignore
+/reference export-ignore
+/dist export-ignore
+/talab-catalog-quotes export-ignore

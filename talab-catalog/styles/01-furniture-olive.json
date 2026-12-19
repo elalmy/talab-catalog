@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Ivory and olive (custom furniture)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Base background", "color": "#FAF8F4" },
+				{ "slug": "surface", "name": "Card surface", "color": "#F1ECE3" },
+				{ "slug": "contrast", "name": "Main text", "color": "#1F211B" },
+				{ "slug": "muted", "name": "Secondary text", "color": "#55584D" },
+				{ "slug": "outline", "name": "Borders and dividers", "color": "#DDD5C7" },
+				{ "slug": "primary", "name": "Primary color (brand)", "color": "#3B4D36" },
+				{ "slug": "primary-dark", "name": "Primary color on hover", "color": "#2A3826" },
+				{ "slug": "secondary", "name": "Secondary highlight", "color": "#8C5327" },
+				{ "slug": "accent", "name": "Soft accent tint", "color": "#E8EDE4" },
+				{ "slug": "danger", "name": "Alert and unavailable", "color": "#A62626" }
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"button": {
+				"border": {
+					"radius": "6px"
+				}
+			}
+		}
+	}
+}

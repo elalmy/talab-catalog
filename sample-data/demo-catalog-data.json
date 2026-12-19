@@ -1,0 +1,560 @@
+{
+  "disclaimer": "All products, SKUs, vehicle compatibility rows, prices, and carton specifications are fictional demonstration data for local testing only.",
+  "categories": [
+    {
+      "slug": "auto-parts",
+      "name": "قطع غيار السيارات",
+      "parent": ""
+    },
+    {
+      "slug": "suspension",
+      "name": "العفشة والتوجيه",
+      "parent": "auto-parts"
+    },
+    {
+      "slug": "brakes",
+      "name": "الفرامل والطنابير",
+      "parent": "auto-parts"
+    },
+    {
+      "slug": "filters",
+      "name": "الفلاتر والصيانة",
+      "parent": "auto-parts"
+    },
+    {
+      "slug": "custom-furniture",
+      "name": "الأثاث والتفصيل",
+      "parent": ""
+    },
+    {
+      "slug": "sofas",
+      "name": "الكنب وغرف المعيشة",
+      "parent": "custom-furniture"
+    },
+    {
+      "slug": "dining",
+      "name": "السفرة والطاولات",
+      "parent": "custom-furniture"
+    },
+    {
+      "slug": "bedrooms",
+      "name": "غرف النوم والأسرّة",
+      "parent": "custom-furniture"
+    },
+    {
+      "slug": "wholesale-supplies",
+      "name": "توريدات الجملة",
+      "parent": ""
+    },
+    {
+      "slug": "cups",
+      "name": "الأكواب والأغطية",
+      "parent": "wholesale-supplies"
+    },
+    {
+      "slug": "food-containers",
+      "name": "عبوات الطعام",
+      "parent": "wholesale-supplies"
+    },
+    {
+      "slug": "packaging-bags",
+      "name": "أكياس التغليف",
+      "parent": "wholesale-supplies"
+    }
+  ],
+  "products": [
+    {
+      "type": "simple",
+      "sku": "DEMO-CL01",
+      "name": "طقم دبرياج كامل (3 قطع)",
+      "categories": [
+        "auto-parts",
+        "suspension"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "auto-hero-clutch.jpg",
+      "short_desc": "طقم دبرياج تجريبي مكوّن من ديسك وأسطوانة وبلية دبرياج.",
+      "desc": "صنف تجريبي لاختبار عرض المواصفات وجدول التوافق في قالب طلب كتالوج. تأكّد من مطابقة الموديل وناقل الحركة مع بيانات التاجر قبل التأكيد.",
+      "meta": {
+        "_tcq_order_unit": "طقم",
+        "_tcq_min_qty": 1,
+        "_tcq_manufacturer": "شركة تجريبية (Aftermarket)",
+        "_tcq_button_label": "أضف لطلب التسعير",
+        "_tcq_fitment": "رينو|لوجان|2018|مانيوال — بيانات تجريبية\nرينو|لوجان|2019|مانيوال — بيانات تجريبية\nرينو|سانديرو|2019|مانيوال — بيانات تجريبية"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-SH02",
+      "name": "مساعد أمامي غاز",
+      "categories": [
+        "auto-parts",
+        "suspension"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "auto-cat-suspension.jpg",
+      "short_desc": "مساعد أمامي تجريبي بنظام غاز وزيت — يُطلب بالقطعة.",
+      "desc": "صنف تجريبي لاختبار إضافة قطعتين أو أكثر مع طقم الدبرياج في طلب تسعير واحد.",
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 1,
+        "_tcq_manufacturer": "شركة تجريبية (Aftermarket)",
+        "_tcq_button_label": "أضف لطلب التسعير",
+        "_tcq_fitment": "رينو|لوجان|2018|أمامي يمين/يسار — بيانات تجريبية\nرينو|لوجان|2020|أمامي يمين/يسار — بيانات تجريبية\nرينو|سانديرو|2018|أمامي — بيانات تجريبية"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-BRK-FR-2026-04A-LONG",
+      "name": "تيل فرامل أمامي سيراميك",
+      "categories": [
+        "auto-parts",
+        "brakes"
+      ],
+      "price": "850",
+      "stock": "instock",
+      "image": "auto-cat-brakes.jpg",
+      "short_desc": "طقم تيل فرامل أمامي بكود طويل لاختبار التفاف الأكواد باتجاه LTR.",
+      "desc": "صنف تجريبي مسعّر لإظهار الفرق بين الصنف المسعّر والصنف الذي يظهر «السعر عند الطلب».",
+      "meta": {
+        "_tcq_order_unit": "طقم",
+        "_tcq_min_qty": 1,
+        "_tcq_manufacturer": "شركة تجريبية (OEM-Grade)",
+        "_tcq_button_label": "أضف لطلب التسعير",
+        "_tcq_fitment": "نيسان|صني N17|2019|أمامي — بيانات تجريبية\nنيسان|صني N17|2020|أمامي — بيانات تجريبية"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-ROT-05",
+      "name": "طنبورة فرامل مهوّاة",
+      "categories": [
+        "auto-parts",
+        "brakes"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "auto-cat-brakes.jpg",
+      "short_desc": "طنبورة فرامل أمامية مهوّاة تجريبية.",
+      "desc": "صنف تجريبي ضمن قسم الفرامل والطنابير.",
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 2,
+        "_tcq_manufacturer": "شركة تجريبية (OEM-Grade)",
+        "_tcq_button_label": "أضف لطلب التسعير",
+        "_tcq_fitment": "نيسان|صني N17|2019|أمامي — بيانات تجريبية"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-FLT-AIR06",
+      "name": "فلتر هواء محرك (اختبار سعر صفر)",
+      "categories": [
+        "auto-parts",
+        "filters"
+      ],
+      "price": "0",
+      "stock": "instock",
+      "image": "auto-cat-filters.jpg",
+      "short_desc": "صنف تجريبي بسعر 0 للتحقق من التمييز بين السعر الفارغ والصفر.",
+      "desc": "صنف تجريبي لاختبار عرض السعر 0 مقابل السعر الفارغ.",
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 1,
+        "_tcq_manufacturer": "شركة تجريبية",
+        "_tcq_button_label": "أضف لطلب التسعير",
+        "_tcq_fitment": "هيونداي|إلنترا HD|2021|1600 سي سي — بيانات تجريبية"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-FLT-OIL07",
+      "name": "فلتر زيت + جلدة & طقم صيانة",
+      "categories": [
+        "auto-parts",
+        "filters"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "auto-cat-filters.jpg",
+      "short_desc": "فلتر زيت مع جلدة — يتضمن رمزي + و & لاختبار ترميز رابط واتساب.",
+      "desc": "صنف تجريبي للتحقق من عدم تلف رموز & و + عند تشفير رسالة واتساب مرة واحدة.",
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 1,
+        "_tcq_manufacturer": "شركة تجريبية",
+        "_tcq_button_label": "أضف لطلب التسعير",
+        "_tcq_fitment": "هيونداي|إلنترا HD|2021|قياسي — بيانات تجريبية\nرينو|لوجان|2018|قياسي — بيانات تجريبية"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-SUS-OOS08",
+      "name": "مقص سفلي أمامي (غير متوفر)",
+      "categories": [
+        "auto-parts",
+        "suspension"
+      ],
+      "price": "",
+      "stock": "outofstock",
+      "image": "",
+      "short_desc": "صنف تجريبي لاختبار حالة نفاد المخزون وعدم وجود صورة.",
+      "desc": "صنف تجريبي بدون صورة وبحالة نفاد مخزون.",
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 1,
+        "_tcq_manufacturer": "شركة تجريبية",
+        "_tcq_button_label": "أضف لطلب التسعير"
+      }
+    },
+    {
+      "type": "variable",
+      "sku": "DEMO-FUR-SF01",
+      "name": "كنبة نور مفصّلة",
+      "categories": [
+        "custom-furniture",
+        "sofas"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "furniture-hero-living.jpg",
+      "short_desc": "كنبة ثلاثية حسب الطلب بقاعدة خشب بلوط طبيعي — اختار العرض والقماش واللون.",
+      "desc": "صنف تجريبي متغيّر بدون أسعار ثابتة (السعر عند الطلب). يمكنك اختيار نفس التصميم بلونين أو مقاسين مختلفين ليظهرا في سطرين مستقلين داخل طلب التسعير.",
+      "attributes": {
+        "pa_width": {
+          "label": "العرض",
+          "terms": [
+            "200 سم",
+            "240 سم",
+            "280 سم"
+          ]
+        },
+        "pa_fabric": {
+          "label": "القماش واللون",
+          "terms": [
+            "كتّان بيج",
+            "مخمل زيتوني",
+            "كتّان رمادي"
+          ]
+        }
+      },
+      "variations": [
+        {
+          "sku": "DEMO-FUR-SF01-240-BG",
+          "pa_width": "240 سم",
+          "pa_fabric": "كتّان بيج",
+          "price": ""
+        },
+        {
+          "sku": "DEMO-FUR-SF01-240-OL",
+          "pa_width": "240 سم",
+          "pa_fabric": "مخمل زيتوني",
+          "price": ""
+        },
+        {
+          "sku": "DEMO-FUR-SF01-200-BG",
+          "pa_width": "200 سم",
+          "pa_fabric": "كتّان بيج",
+          "price": ""
+        },
+        {
+          "sku": "DEMO-FUR-SF01-280-GR",
+          "pa_width": "280 سم",
+          "pa_fabric": "كتّان رمادي",
+          "price": ""
+        }
+      ],
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "عمق 92 سم × ارتفاع 82 سم",
+        "_tcq_button_label": "اطلب تسعير بالمقاس"
+      }
+    },
+    {
+      "type": "variable",
+      "sku": "DEMO-FUR-SF02",
+      "name": "كنبة وادي مخمل",
+      "categories": [
+        "custom-furniture",
+        "sofas"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "furniture-sofa-olive.jpg",
+      "short_desc": "كنبة مخمل زيتوني بأرجل جوز مدخن — مثال لصنف متغيّر بأسعار إرشادية.",
+      "desc": "صنف تجريبي متغيّر لإثبات عمل نموذج WooCommerce القياسي مع الإضافة عند وجود أسعار.",
+      "attributes": {
+        "pa_width": {
+          "label": "العرض",
+          "terms": [
+            "200 سم",
+            "240 سم"
+          ]
+        },
+        "pa_fabric": {
+          "label": "القماش واللون",
+          "terms": [
+            "مخمل زيتوني",
+            "كتّان بيج"
+          ]
+        }
+      },
+      "variations": [
+        {
+          "sku": "DEMO-FUR-SF02-200-OL",
+          "pa_width": "200 سم",
+          "pa_fabric": "مخمل زيتوني",
+          "price": "18500"
+        },
+        {
+          "sku": "DEMO-FUR-SF02-240-OL",
+          "pa_width": "240 سم",
+          "pa_fabric": "مخمل زيتوني",
+          "price": "21500"
+        },
+        {
+          "sku": "DEMO-FUR-SF02-240-BG",
+          "pa_width": "240 سم",
+          "pa_fabric": "كتّان بيج",
+          "price": "20500"
+        }
+      ],
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "عمق 90 سم × ارتفاع 80 سم",
+        "_tcq_button_label": "اطلب تسعير بالمقاس"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-FUR-DN01",
+      "name": "طاولة سفرة بلوط طبيعي (6 مقاعد)",
+      "categories": [
+        "custom-furniture",
+        "dining"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "furniture-room-dining.jpg",
+      "short_desc": "طاولة سفرة 180 × 100 سم مع 6 كراسي منجّدة كتّان.",
+      "desc": "صنف تجريبي ضمن قسم السفرة والطاولات.",
+      "meta": {
+        "_tcq_order_unit": "طقم",
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "180 × 100 × 75 سم",
+        "_tcq_button_label": "اطلب تسعير بالمقاس"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-FUR-DN02",
+      "name": "طقم سفرة جوز مدخن (8 مقاعد)",
+      "categories": [
+        "custom-furniture",
+        "dining"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "furniture-room-dining.jpg",
+      "short_desc": "طاولة سفرة 220 × 100 سم بتشطيب جوز مطفي.",
+      "desc": "صنف تجريبي ضمن قسم السفرة والطاولات.",
+      "meta": {
+        "_tcq_order_unit": "طقم",
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "220 × 100 × 75 سم",
+        "_tcq_button_label": "اطلب تسعير بالمقاس"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-FUR-BD01",
+      "name": "سرير منجّد بظهر مرتفع (180 سم)",
+      "categories": [
+        "custom-furniture",
+        "bedrooms"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "furniture-room-bedroom.jpg",
+      "short_desc": "سرير مزدوج لمرتبة 180 × 200 سم مع قماش قابل للتخصيص.",
+      "desc": "صنف تجريبي ضمن قسم غرف النوم والأسرّة.",
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "180 × 215 × 110 سم",
+        "_tcq_button_label": "اطلب تسعير بالمقاس"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-FUR-BD02",
+      "name": "وحدة كومود خشب بلوط",
+      "categories": [
+        "custom-furniture",
+        "bedrooms"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "furniture-room-bedroom.jpg",
+      "short_desc": "كومود بدرجين متناسق مع السرير المنجّد.",
+      "desc": "صنف تجريبي ضمن قسم غرف النوم والأسرّة.",
+      "meta": {
+        "_tcq_order_unit": "قطعة",
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "55 × 42 × 50 سم",
+        "_tcq_button_label": "اطلب تسعير بالمقاس"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-CUP-12OZ",
+      "name": "كوب قهوة ورقي مزدوج الجدار",
+      "categories": [
+        "wholesale-supplies",
+        "cups"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "wholesale-cat-cups.jpg",
+      "short_desc": "أكواب ساخنة سادة بدون طباعة — تُطلب بالكرتونة (100 كوب/كرتونة).",
+      "desc": "صنف تجريبي لاختبار طلب 3 كراتين أكواب مع إبقاء وحدة الطلب «كرتونة» واضحة ومفصولة عن عدد القطع بداخلها (100).",
+      "meta": {
+        "_tcq_order_unit": "كرتونة",
+        "_tcq_pcs_per_unit": 100,
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "12 أونص (350 مل)",
+        "_tcq_button_label": "أضف للقائمة"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-CUP-8OZ",
+      "name": "كوب قهوة كرافت صغير",
+      "categories": [
+        "wholesale-supplies",
+        "cups"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "wholesale-cat-cups.jpg",
+      "short_desc": "أكواب كرافت مزدوجة الجدار — الحد الأدنى كرتونتان.",
+      "desc": "صنف تجريبي ضمن قسم الأكواب والأغطية.",
+      "meta": {
+        "_tcq_order_unit": "كرتونة",
+        "_tcq_pcs_per_unit": 100,
+        "_tcq_min_qty": 2,
+        "_tcq_capacity_label": "8 أونص (240 مل)",
+        "_tcq_button_label": "أضف للقائمة"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-BOX-900ML",
+      "name": "عبوة طعام كرافت تيك أواي",
+      "categories": [
+        "wholesale-supplies",
+        "food-containers"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "wholesale-cat-containers.jpg",
+      "short_desc": "علبة وجبات سادة كرافت مقاومة للرطوبة — 50 عبوة بالكرتونة.",
+      "desc": "صنف تجريبي لاختبار طلب كرتونتين عبوات مع 3 كراتين أكواب في رسالة جملة واحدة.",
+      "meta": {
+        "_tcq_order_unit": "كرتونة",
+        "_tcq_pcs_per_unit": 50,
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "900 مل",
+        "_tcq_button_label": "أضف للقائمة"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-BOX-1200ML",
+      "name": "بولة سلطة كرافت بغطاء شفاف",
+      "categories": [
+        "wholesale-supplies",
+        "food-containers"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "wholesale-cat-containers.jpg",
+      "short_desc": "بولة دائرية بغطاء مسطّح شفاف — 150 قطعة بالكرتونة.",
+      "desc": "صنف تجريبي ضمن قسم عبوات الطعام.",
+      "meta": {
+        "_tcq_order_unit": "كرتونة",
+        "_tcq_pcs_per_unit": 150,
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "1200 مل",
+        "_tcq_button_label": "أضف للقائمة"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-BAG-KRAFT-M",
+      "name": "شنطة ورق كرافت يد مبرومة (وسط)",
+      "categories": [
+        "wholesale-supplies",
+        "packaging-bags"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "wholesale-cat-bags.jpg",
+      "short_desc": "أكياس كرافت سادة قوية — 250 شنطة بالكرتونة، الحد الأدنى كرتونتان.",
+      "desc": "صنف تجريبي ضمن قسم أكياس التغليف.",
+      "meta": {
+        "_tcq_order_unit": "كرتونة",
+        "_tcq_pcs_per_unit": 250,
+        "_tcq_min_qty": 2,
+        "_tcq_capacity_label": "26 × 14 × 32 سم",
+        "_tcq_button_label": "أضف للقائمة"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-BAG-WHITE-S",
+      "name": "شنطة تيك أواي بيضاء (صغير)",
+      "categories": [
+        "wholesale-supplies",
+        "packaging-bags"
+      ],
+      "price": "",
+      "stock": "instock",
+      "image": "wholesale-cat-bags.jpg",
+      "short_desc": "أكياس ورق بيضاء سادة للمشروبات والمخبوزات.",
+      "desc": "صنف تجريبي ضمن قسم أكياس التغليف.",
+      "meta": {
+        "_tcq_order_unit": "كرتونة",
+        "_tcq_pcs_per_unit": 300,
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "20 × 12 × 25 سم",
+        "_tcq_button_label": "أضف للقائمة"
+      }
+    },
+    {
+      "type": "simple",
+      "sku": "DEMO-CUP-OOS",
+      "name": "كوب بارد شفاف بغطاء قبة (غير متوفر)",
+      "categories": [
+        "wholesale-supplies",
+        "cups"
+      ],
+      "price": "",
+      "stock": "outofstock",
+      "image": "wholesale-cat-cups.jpg",
+      "short_desc": "صنف تجريبي غير متوفر للتحقق من تعطيل زر الإضافة في جدول الطلب السريع.",
+      "desc": "صنف تجريبي لاختبار نفاد المخزون في جدول الجملة.",
+      "meta": {
+        "_tcq_order_unit": "كرتونة",
+        "_tcq_pcs_per_unit": 100,
+        "_tcq_min_qty": 1,
+        "_tcq_capacity_label": "16 أونص",
+        "_tcq_button_label": "أضف للقائمة"
+      }
+    }
+  ]
+}

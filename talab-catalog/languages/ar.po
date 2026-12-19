@@ -1,0 +1,1716 @@
+# Copyright (C) 2026 Ahmed Abdelhamed
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"Last-Translator: Ahmed Abdelhamed <https://ahmed-abdelhamed.com/>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-19T05:00:00+00:00\n"
+"POT-Creation-Date: 2026-12-19T05:34:38+00:00\n"
+"Project-Id-Version: Talab Catalog 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/talab-catalog\n"
+"X-Domain: talab-catalog\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+#: inc/admin-guide.php:25
+msgid "Talab Catalog"
+msgstr "طلب كتالوج"
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://ahmed-abdelhamed.com/talab-catalog/"
+msgstr "https://ahmed-abdelhamed.com/talab-catalog/"
+
+#. Description of the theme
+#: style.css:6
+msgid "Talab Catalog is a lightweight WordPress block theme for product catalogs and businesses that sell by quotation. It includes three editable starter pages for auto parts, made-to-order furniture and wholesale supplies. Designed for Arabic and English, it supports right-to-left layouts, locally hosted fonts and WooCommerce. Collecting quote requests and preparing WhatsApp messages requires a compatible plugin."
+msgstr "طلب كتالوج قالب ووردبريس خفيف لعرض المنتجات والبيع عن طريق عروض الأسعار. ابدأ بواجهة جاهزة لقطع غيار السيارات أو الأثاث حسب الطلب أو توريدات الجملة، وعدّلها من محرّر ووردبريس. يدعم القالب العربية والإنجليزية وووكومرس، ويشمل خطوطًا عربية محلية. تجميع الأصناف وتجهيز رسالة التسعير على واتساب يحتاجان إلى إضافة متوافقة."
+
+#. Author of the theme
+#: style.css:4
+msgid "Ahmed Abdelhamed"
+msgstr "أحمد عبد الحميد"
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://ahmed-abdelhamed.com/"
+msgstr "https://ahmed-abdelhamed.com/"
+
+#: functions.php:165
+msgid "Secondary accent button"
+msgstr "زر تمييز ثانوي"
+
+#: functions.php:173
+msgid "Bordered catalog card"
+msgstr "بطاقة كتالوج بإطار"
+
+#: functions.php:181
+msgid "Minimal editorial card"
+msgstr "بطاقة عرض هادئة"
+
+#: functions.php:189
+msgid "Part code / SKU (LTR)"
+msgstr "رمز الصنف / SKU (LTR)"
+
+#: functions.php:197
+msgid "Soft highlight badge"
+msgstr "شارة تمييز ناعمة"
+
+#: functions.php:205
+msgid "Accent status badge"
+msgstr "شارة حالة بارزة"
+
+#: functions.php:213
+msgid "Outlined tag"
+msgstr "وسم بإطار"
+
+#: functions.php:221
+msgid "Checkmark specification list"
+msgstr "قائمة مواصفات بعلامة صح"
+
+#: functions.php:229
+msgid "Catalog item frame (4:3)"
+msgstr "إطار صورة صنف (4:3)"
+
+#: functions.php:237
+msgid "Compact catalog table"
+msgstr "جدول كتالوج منسّق"
+
+#: functions.php:254
+msgid "Talab Catalog: Full starter demos"
+msgstr "طلب كتالوج: الديموهات الكاملة"
+
+#: functions.php:255
+msgid "Complete editable starter pages for auto parts, custom furniture, and wholesale supplies."
+msgstr "صفحات بداية كاملة قابلة للتعديل لقطع غيار السيارات والأثاث حسب الطلب وتوريدات الجملة."
+
+#: functions.php:262
+msgid "Talab Catalog: Auto parts sections"
+msgstr "طلب كتالوج: أقسام قطع الغيار"
+
+#: functions.php:263
+msgid "Search-first hero, part categories, featured parts list, compatibility table, and inquiry guidance."
+msgstr "مقدمة تركّز على البحث، وأقسام القطع، وقائمة أصناف تجريبية، وجدول توافق، ومسار الاستفسار."
+
+#: functions.php:270
+msgid "Talab Catalog: Custom furniture sections"
+msgstr "طلب كتالوج: أقسام الأثاث والتفصيل"
+
+#: functions.php:271
+msgid "Editorial room hero, room categories, wide gallery, finish swatches, and centimeter sizing guide."
+msgstr "مقدمة بصورة غرفة، والتصنيف حسب الغرف، ومعرض صور واسع، وعينات الخامات، ودليل المقاسات بالسنتيمتر."
+
+#: functions.php:278
+msgid "Talab Catalog: Wholesale supplies sections"
+msgstr "طلب كتالوج: أقسام توريدات الجملة"
+
+#: functions.php:279
+msgid "Supply catalog hero, packaging categories, quick-order table, and carton packing terms."
+msgstr "مقدمة كتالوج الجملة، وأقسام التغليف، وجدول الطلب السريع، وملاحظات التعبئة بالكرتونة."
+
+#: functions.php:286
+msgid "Talab Catalog: Shared catalog sections"
+msgstr "طلب كتالوج: أقسام مشتركة"
+
+#: functions.php:287
+msgid "Quotation steps, frequently asked questions, inquiry callout, policies, and live product grids."
+msgstr "خطوات طلب التسعير، والأسئلة الشائعة، ودعوة الاستفسار، والسياسات، وشبكة المنتجات الحية."
+
+#: functions.php:295
+msgid "Talab Catalog: Product page layouts"
+msgstr "طلب كتالوج: تخطيطات صفحة المنتج"
+
+#: functions.php:296
+msgid "Dynamic WooCommerce single-product layouts tailored for auto parts, furniture, and wholesale."
+msgstr "تخطيطات صفحة منتج ديناميكية لووكومرس مخصصة لقطع الغيار والأثاث وتوريدات الجملة."
+
+#: inc/admin-guide.php:24
+msgid "Talab Catalog theme guide"
+msgstr "دليل قالب طلب كتالوج"
+
+#: inc/admin-guide.php:79
+msgid "Auto parts catalog (Primary demo)"
+msgstr "كتالوج قطع غيار السيارات (الديمو الرئيسي)"
+
+#: inc/admin-guide.php:80
+msgid "Search-first opening for part names and SKUs, vehicle-system categories, scannable part list with LTR codes, sample compatibility table, and a “Don’t know the part number?” helper."
+msgstr "مقدمة تبدأ بالبحث بالاسم أو الكود، وأقسام حسب أنظمة السيارة، وقائمة قطع واضحة بأكواد LTR، وجدول توافق تجريبي، ومسار «مش عارف رقم القطعة؟»."
+
+#: inc/admin-guide.php:81
+msgid "Suggested style: Default (Auto navy & orange) · Font: Cairo or IBM Plex Sans Arabic"
+msgstr "التنسيق المقترح: الافتراضي (كحلي وبرتقالي) · الخط: Cairo أو IBM Plex Sans Arabic"
+
+#: inc/admin-guide.php:83
+msgid "Preview of the Auto Parts starter catalog layout"
+msgstr "معاينة تخطيط ديمو قطع غيار السيارات"
+
+#: inc/admin-guide.php:86
+msgid "Custom furniture catalog"
+msgstr "كتالوج الأثاث والتفصيل حسب الطلب"
+
+#: inc/admin-guide.php:87
+msgid "Room-led editorial layout with calm spacing, browse-by-room grid, wide product gallery, readable fabric and wood finish swatches, and centimeter measurement instructions."
+msgstr "واجهة هادئة تبدأ بصورة أثاث داخل غرفة، وتصنيف حسب الغرف، وشبكة صور واسعة، وعينات خامات وألوان مقروءة، وتعليمات القياس بالسنتيمتر."
+
+#: inc/admin-guide.php:88
+msgid "Suggested style: Ivory and olive · Font: Tajawal or Cairo"
+msgstr "التنسيق المقترح: عاجي وزيتوني · الخط: Tajawal أو Cairo"
+
+#: inc/admin-guide.php:90
+msgid "Preview of the Custom Furniture starter catalog layout"
+msgstr "معاينة تخطيط ديمو الأثاث والتفصيل"
+
+#: inc/admin-guide.php:93
+msgid "Wholesale supplies catalog"
+msgstr "كتالوج توريدات المطاعم والكافيهات بالجملة"
+
+#: inc/admin-guide.php:94
+msgid "Compact B2B layout for restaurants and cafes: cups, food containers, and packaging bags with a desktop quick-order table showing SKU, capacity, carton unit, pieces per carton, and minimum quantity."
+msgstr "تخطيط عملي للمطاعم والكافيهات: أكواب وعبوات طعام وأكياس تغليف مع جدول طلب سريع يوضح الكود والسعة ووحدة الكرتونة وعدد القطع والحد الأدنى."
+
+#: inc/admin-guide.php:95
+msgid "Suggested style: Petrol and kraft · Font: IBM Plex Sans Arabic or Cairo"
+msgstr "التنسيق المقترح: بترولي وكرافت · الخط: IBM Plex Sans Arabic أو Cairo"
+
+#: inc/admin-guide.php:97
+msgid "Preview of the Wholesale Supplies starter catalog layout"
+msgstr "معاينة تخطيط ديمو توريدات الجملة"
+
+#: inc/admin-guide.php:104
+msgid "Talab Catalog quick-start guide"
+msgstr "دليل البدء السريع — طلب كتالوج"
+
+#. translators: %s: Theme version number.
+#: inc/admin-guide.php:109
+#, php-format
+msgid "Version %s"
+msgstr "الإصدار %s"
+
+#: inc/admin-guide.php:116
+msgid "Build an editable Arabic or English product catalog using native WordPress blocks. Colors, local Arabic fonts, headers, footers, and WooCommerce templates are managed directly inside the Site Editor — no page builders required."
+msgstr "أنشئ كتالوج منتجات عربي أو إنجليزي قابلًا للتعديل ببلوكات ووردبريس الأصلية. تُدار الألوان والخطوط العربية المحلية والهيدر والفوتر وقوالب ووكومرس من محرّر الموقع مباشرة من دون إضافات بناء صفحات."
+
+#: inc/admin-guide.php:119
+msgid "Create a new catalog page"
+msgstr "إنشاء صفحة كتالوج جديدة"
+
+#: inc/admin-guide.php:120
+msgid "Colors and Arabic fonts"
+msgstr "الألوان والخطوط العربية"
+
+#: inc/admin-guide.php:121
+msgid "Open the Site Editor"
+msgstr "فتح محرّر الموقع"
+
+#: inc/admin-guide.php:122
+msgid "Edit templates"
+msgstr "تعديل القوالب"
+
+#: inc/admin-guide.php:127
+msgid "Before you publish your catalog:"
+msgstr "قبل نشر الكتالوج:"
+
+#: inc/admin-guide.php:128
+msgid "All part numbers, compatibility rows, measurements, carton quantities, and photos in the starter patterns are sample content only. Replace them with your verified records before launching. The theme does not import demo posts or change your homepage settings on activation."
+msgstr "جميع أكواد القطع وصفوف التوافق والمقاسات وكميات الكراتين والصور داخل أنماط البداية هي بيانات تجريبية فقط. استبدلها ببياناتك المعتمدة قبل الإطلاق. لا يستورد القالب محتوى تجريبيًا ولا يغيّر إعدادات صفحتك الرئيسية عند التفعيل."
+
+#: inc/admin-guide.php:131
+msgid "Three starter demos included"
+msgstr "ثلاثة ديموهات بداية مدمجة"
+
+#: inc/admin-guide.php:133
+msgid "Open Pages → Add New Page to pick a starter demo from the modal, or insert it anytime from the Patterns library under “Talab Catalog: Full starter demos”. Inserting a page pattern never changes the rest of your site’s colors automatically."
+msgstr "افتح «صفحات ← أضف صفحة جديدة» لاختيار ديمو من نافذة البداية، أو أدرجه في أي وقت من مكتبة الأنماط ضمن «طلب كتالوج: الديموهات الكاملة». إدراج نمط صفحة لا يغيّر ألوان بقية الموقع تلقائيًا."
+
+#: inc/admin-guide.php:146
+msgid "Start with a new page"
+msgstr "ابدأ بصفحة جديدة"
+
+#: inc/admin-guide.php:152
+msgid "Setup in four steps"
+msgstr "الإعداد في أربع خطوات"
+
+#: inc/admin-guide.php:155
+msgid "1. Create your page and pick a template"
+msgstr "1. أنشئ الصفحة واختر قالبها"
+
+#: inc/admin-guide.php:156
+msgid "Add a new page, choose one of the 3 starter demos, and switch its template in the Page sidebar to “Catalog page (full header and footer)” or “Campaign showcase (minimal header)” for ad landing pages."
+msgstr "أضف صفحة جديدة، اختر أحد الديموهات الثلاثة، وبدّل قالبها من الشريط الجانبي إلى «صفحة كتالوج (هيدر وفوتر كاملان)» أو «صفحة عرض مختصرة للإعلانات»."
+
+#: inc/admin-guide.php:160
+msgid "2. Choose colors and a local Arabic font"
+msgstr "2. اختر الألوان والخط العربي المحلي"
+
+#: inc/admin-guide.php:161
+msgid "In Site Editor → Styles, pick from 6 color schemes (default + 5 alternatives, including a dark showroom) and 3 locally hosted WOFF2 fonts: Cairo, Tajawal, and IBM Plex Sans Arabic — with zero external font requests."
+msgstr "من «محرّر الموقع ← الأنماط (Styles)»، اختر من 6 تنسيقات ألوان (الافتراضي و5 بدائل بينها تنسيق داكن) و3 خطوط عربية محلية بصيغة WOFF2: Cairo وTajawal وIBM Plex Sans Arabic من دون أي طلبات خارجية."
+
+#: inc/admin-guide.php:165
+msgid "3. Connect real WooCommerce products"
+msgstr "3. اربط منتجات ووكومرس الفعلية"
+
+#: inc/admin-guide.php:169
+msgid "WooCommerce is active. Replace any sample item block with the “Live WooCommerce products grid” pattern and filter it by your category, or open Site Editor → Templates → Single Product to pick an industry-specific product layout."
+msgstr "ووكومرس مفعّل حاليًا. استبدل أي قسم أصناف تجريبي بنمط «شبكة منتجات ووكومرس الحية» وصفّه حسب تصنيفك، أو افتح «محرّر الموقع ← القوالب ← منتج واحد» لاختيار تخطيط مناسب لنشاطك."
+
+#: inc/admin-guide.php:171
+msgid "The theme works standalone with manual catalog blocks. When you are ready to manage live SKUs, variations, and stock, install WooCommerce from Plugins → Add New. WooCommerce templates stay hidden until WooCommerce is active."
+msgstr "يعمل القالب منفردًا ببلوكات كتالوج يدوية. وعندما تصبح جاهزًا لإدارة الأكواد والاختيارات والمخزون فعليًا، ثبّت WooCommerce من «إضافات ← أضف جديد». تبقى قوالب ووكومرس مخفية ما دامت الإضافة غير مفعّلة."
+
+#: inc/admin-guide.php:178
+msgid "4. Set your homepage and quote plugin"
+msgstr "4. عيّن الصفحة الرئيسية وإضافة التسعير"
+
+#: inc/admin-guide.php:181
+msgid "Assign your catalog page under Settings → Reading → Your homepage displays → A static page. To collect multi-item quote lists, filter by Year/Make/Model, or prepare WhatsApp messages, install and configure a compatible plugin of your choice."
+msgstr "عيّن صفحة الكتالوج من «الإعدادات ← قراءة ← تعرض صفحتك الرئيسية ← صفحة ثابتة». ولتجميع عدة أصناف في قائمة تسعير أو التصفية حسب السيارة أو تجهيز رسالة واتساب، ثبّت واضبط إضافة متوافقة تختارها."
+
+#: inc/admin-guide.php:185
+msgid "Reading settings"
+msgstr "إعدادات القراءة"
+
+#: inc/admin-guide.php:187
+msgid "Browse plugins"
+msgstr "تصفح الإضافات"
+
+#: inc/admin-guide.php:194
+msgid "Talab Catalog is built by Ahmed Abdelhamed and released free under GPL-2.0-or-later. See readme.txt for full setup notes, compatible WordPress.org plugins, and asset credits."
+msgstr "طوّر قالب طلب كتالوج أحمد عبد الحميد وهو مجاني بموجب رخصة GPL-2.0-or-later. راجع ملف readme.txt لتفاصيل الإعداد والإضافات المتوافقة على WordPress.org وتوثيق الأصول."
+
+#: inc/admin-guide.php:197
+msgid "Documentation"
+msgstr "التوثيق والشرح"
+
+#: patterns/auto-categories.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: System categories grid"
+msgstr "قطع الغيار: شبكة أقسام الأنظمة"
+
+#: patterns/auto-categories.php:6
+msgctxt "Pattern description"
+msgid "Three core automotive part categories (suspension, brakes, and filters) with an editable slot for a Year/Make/Model filter plugin."
+msgstr "ثلاثة أقسام رئيسية لقطع الغيار (العفشة، الفرامل، الفلاتر) مع مساحة قابلة لإضافة فلتر الماركة والموديل والسنة."
+
+#: patterns/auto-categories.php:22
+msgid "Browse by part system"
+msgstr "تصفّح حسب أقسام السيارة"
+
+#: patterns/auto-categories.php:25
+msgid "Start with the vehicle section, or insert a Year/Make/Model filter plugin block above this grid."
+msgstr "ابدأ بالقسم المطلوب، أو أدرج بلوك إضافة التصفية حسب الماركة والموديل والسنة أعلى هذه الشبكة."
+
+#: patterns/auto-categories.php:39
+msgid "Pair of unbranded matte-black front shock absorbers and suspension springs"
+msgstr "زوج من المساعدين الأماميين باللون الأسود المطفي مع ياي العفشة"
+
+#: patterns/auto-categories.php:42
+msgid "Suspension & steering"
+msgstr "العفشة والتوجيه"
+
+#: patterns/auto-categories.php:45
+msgid "Shock absorbers, control arms, clutch kits, mounts, and front-end components."
+msgstr "مساعدون، مقصات، أطقم دبرياج، قواعد، ومكونات العفشة الأمامية."
+
+#: patterns/auto-categories.php:48
+msgid "View suspension parts"
+msgstr "تصفّح قطع العفشة"
+
+#: patterns/auto-categories.php:60
+msgid "Ventilated steel automotive brake rotor next to ceramic brake pads"
+msgstr "طنبورة فرامل مهوّاة بجوار طقم تيل فرامل سيراميك"
+
+#: patterns/auto-categories.php:63
+msgid "Brakes & rotors"
+msgstr "الفرامل والطنابير"
+
+#: patterns/auto-categories.php:66
+msgid "Front and rear brake pads, ventilated rotors, drums, and brake hardware."
+msgstr "تيل فرامل أمامي وخلفي، طنابير مهوّاة، ومستلزمات نظام الفرامل."
+
+#: patterns/auto-categories.php:69
+msgid "View brake parts"
+msgstr "تصفّح قطع الفرامل"
+
+#: patterns/auto-categories.php:81
+msgid "Automotive maintenance filter set with air, oil, and cabin filters"
+msgstr "طقم فلاتر صيانة للسيارة يشمل فلتر هواء وزيت وتكييف"
+
+#: patterns/auto-categories.php:84
+msgid "Filters & maintenance"
+msgstr "الفلاتر والصيانة"
+
+#: patterns/auto-categories.php:87
+msgid "Engine air filters, spin-on oil filters, cabin filters, and service kits."
+msgstr "فلاتر هواء محرك، فلاتر زيت، فلاتر تكييف، وأطقم الصيانة الدورية."
+
+#: patterns/auto-categories.php:90
+msgid "View filter parts"
+msgstr "تصفّح الفلاتر"
+
+#: patterns/auto-compatibility-table.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: Sample compatibility table"
+msgstr "قطع الغيار: جدول توافق تجريبي"
+
+#: patterns/auto-compatibility-table.php:6
+msgctxt "Pattern description"
+msgid "Editable table showing how a merchant lists part codes and verified vehicle fitment. Includes an explicit demo-data disclaimer."
+msgstr "جدول قابل للتعديل يوضح طريقة عرض أكواد القطع وتوافقها مع السيارات مع تنبيه واضح بأن البيانات تجريبية."
+
+#: patterns/auto-compatibility-table.php:14
+msgid "Vehicle compatibility table (example)"
+msgstr "جدول التوافق مع السيارات (مثال تجريبي)"
+
+#: patterns/auto-compatibility-table.php:17
+msgid "Show clear fitment data entered from your verified merchant records. Always confirm exact engine and trim before shipping."
+msgstr "اعرض بيانات التوافق المعتمدة من سجلاتك الفعلية. يُنصح دائمًا بتأكيد نوع المحرك والفئة قبل الشحن."
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Part code"
+msgstr "رقم القطعة"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Make"
+msgstr "الماركة"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Model"
+msgstr "الموديل"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Years"
+msgstr "السنوات"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Position / note"
+msgstr "الموضع / ملاحظة"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Renault"
+msgstr "رينو"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Logan"
+msgstr "لوجان"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Manual transmission (sample entry)"
+msgstr "ناقل حركة يدوي / مانيوال (بيان تجريبي)"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Front left / right (sample entry)"
+msgstr "أمامي يمين / يسار (بيان تجريبي)"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Nissan"
+msgstr "نيسان"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Sunny N17"
+msgstr "صني N17"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Front axle (sample entry)"
+msgstr "المحور الأمامي (بيان تجريبي)"
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Notice: Rows above are illustrative demo data only and not verified mechanical fitment. Replace with your supplier catalog data."
+msgstr "تنبيه: الصفوف أعلاه أمثلة توضيحية تجريبية فقط وليست توافقًا ميكانيكيًا معتمدًا. استبدلها ببيانات المورد الفعلية."
+
+#: patterns/auto-part-inquiry.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: Don’t know the part number?"
+msgstr "قطع الغيار: مش عارف رقم القطعة؟"
+
+#: patterns/auto-part-inquiry.php:6
+msgctxt "Pattern description"
+msgid "Helpful path for shoppers who do not have the OEM code yet, listing what details to share and providing a jump to the inquiry section."
+msgstr "مسار إرشادي للعميل الذي لا يعرف رقم القطعة، يوضح البيانات المطلوبة ويوجهه إلى وسيلة الاستفسار."
+
+#: patterns/auto-part-inquiry.php:20
+msgid "Need help finding a code?"
+msgstr "هل تحتاج مساعدة في تحديد الكود؟"
+
+#: patterns/auto-part-inquiry.php:23
+#: patterns/hero-auto-parts.php:47
+msgid "Don’t know the part number?"
+msgstr "مش عارف رقم القطعة؟"
+
+#: patterns/auto-part-inquiry.php:26
+msgid "Send a short message with the basic vehicle details below so the merchant can confirm the right part before quoting."
+msgstr "أرسل رسالة مختصرة ببيانات السيارة الأساسية أدناه حتى يتمكن التاجر من تأكيد القطعة المناسبة قبل التسعير."
+
+#: patterns/auto-part-inquiry.php:31
+msgid "Vehicle make, model, and model year."
+msgstr "ماركة السيارة والموديل وسنة الصنع."
+
+#: patterns/auto-part-inquiry.php:34
+msgid "Transmission type or engine size when relevant."
+msgstr "نوع ناقل الحركة أو سعة المحرك عند الحاجة."
+
+#: patterns/auto-part-inquiry.php:37
+msgid "A clear name or photo of the old part (only share extra numbers if you choose to)."
+msgstr "اسم القطعة أو صورة واضحة للقطعة القديمة (لا تشارك أرقامًا إضافية إلا باختيارك)."
+
+#: patterns/auto-part-inquiry.php:49
+msgid "Inquiry channel slot"
+msgstr "مساحة وسيلة الاستفسار"
+
+#: patterns/auto-part-inquiry.php:52
+msgid "Replace this box with a link to your contact page, a form plugin block, or your configured quote plugin."
+msgstr "استبدل هذا الصندوق برابط صفحة التواصل أو بلوك نموذج استفسار أو إضافة التسعير المضبوطة لديك."
+
+#: patterns/auto-part-inquiry.php:57
+msgid "Go to inquiry options"
+msgstr "الانتقال لخيارات الاستفسار"
+
+#: patterns/auto-parts-list.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: Featured sample parts"
+msgstr "قطع الغيار: أصناف تجريبية مميزة"
+
+#: patterns/auto-parts-list.php:6
+msgctxt "Pattern description"
+msgid "Three sample spare-part cards displaying LTR part numbers, manufacturer label, availability tag, and quotation anchor. Replace with the Live WooCommerce products grid when using WooCommerce."
+msgstr "ثلاث بطاقات تجريبية تعرض كود القطعة باتجاه LTR والشركة المصنّعة وحالة التوافر وزر طلب التسعير. استبدلها بشبكة ووكومرس الحية عند التفعيل."
+
+#: patterns/auto-parts-list.php:20
+msgid "Sample featured parts"
+msgstr "أمثلة لقطع الغيار"
+
+#: patterns/auto-parts-list.php:23
+msgid "Sample entries showing code, manufacturer, and stock status. Replace with your own items or a live WooCommerce grid."
+msgstr "بطاقات تجريبية تعرض الكود والشركة المصنّعة والتوافر. استبدلها بأصنافك الفعلية أو بشبكة منتجات ووكومرس."
+
+#: patterns/auto-parts-list.php:31
+msgid "Open full catalog"
+msgstr "فتح الكتالوج كاملًا"
+
+#: patterns/auto-parts-list.php:46
+msgid "Complete clutch kit sample item"
+msgstr "صورة تجريبية لطقم دبرياج كامل"
+
+#: patterns/auto-parts-list.php:54
+#: patterns/auto-parts-list.php:92
+msgid "In stock"
+msgstr "متوفر"
+
+#: patterns/auto-parts-list.php:59
+msgid "Complete clutch kit (3 pieces)"
+msgstr "طقم دبرياج كامل (3 قطع)"
+
+#: patterns/auto-parts-list.php:62
+msgid "Manufacturer: Sample Aftermarket · Unit: Set"
+msgstr "الشركة المصنّعة: مصنّع تجريبي · الوحدة: طقم"
+
+#: patterns/auto-parts-list.php:65
+#: patterns/auto-parts-list.php:103
+#: patterns/auto-parts-list.php:141
+msgid "Price on request"
+msgstr "السعر عند الطلب"
+
+#: patterns/auto-parts-list.php:70
+#: patterns/auto-parts-list.php:108
+#: patterns/auto-parts-list.php:146
+msgid "Add to quote request"
+msgstr "أضف لطلب التسعير"
+
+#: patterns/auto-parts-list.php:84
+msgid "Front shock absorber sample item"
+msgstr "صورة تجريبية لمساعد أمامي"
+
+#: patterns/auto-parts-list.php:97
+msgid "Front gas shock absorber"
+msgstr "مساعد أمامي غاز"
+
+#: patterns/auto-parts-list.php:100
+msgid "Manufacturer: Sample Aftermarket · Unit: Piece"
+msgstr "الشركة المصنّعة: مصنّع تجريبي · الوحدة: قطعة"
+
+#: patterns/auto-parts-list.php:122
+msgid "Front ceramic brake pad set sample item"
+msgstr "صورة تجريبية لطقم تيل فرامل أمامي"
+
+#: patterns/auto-parts-list.php:130
+msgid "Check stock"
+msgstr "تأكيد التوافر عند الطلب"
+
+#: patterns/auto-parts-list.php:135
+msgid "Front ceramic brake pads"
+msgstr "تيل فرامل أمامي سيراميك"
+
+#: patterns/auto-parts-list.php:138
+msgid "Manufacturer: Sample OEM-Grade · Unit: Set"
+msgstr "الشركة المصنّعة: مصنّع تجريبي · الوحدة: طقم"
+
+#: patterns/catalog-faq.php:3
+msgctxt "Pattern title"
+msgid "Shared: Catalog FAQ accordion"
+msgstr "مشترك: الأسئلة الشائعة"
+
+#: patterns/catalog-faq.php:6
+msgctxt "Pattern description"
+msgid "Accessible FAQ accordion using core/details blocks covering pricing on request, availability, compatibility, and custom orders."
+msgstr "قائمة أسئلة شائعة قابلة للطي باستخدام بلوك التفاصيل حول التسعير والتوافر والتوافق والتفصيل."
+
+#: patterns/catalog-faq.php:14
+msgid "Frequently asked questions"
+msgstr "الأسئلة الشائعة"
+
+#: patterns/catalog-faq.php:18
+msgid "Why are some items marked “Price on request”?"
+msgstr "لماذا تظهر بعض الأصناف بعبارة «السعر عند الطلب»؟"
+
+#: patterns/catalog-faq.php:19
+msgid "Prices for spare parts, custom dimensions, and wholesale cartons can change with supplier stock, finishes, and order volume. Sending your list lets the merchant reply with a current price."
+msgstr "تتغير أسعار قطع الغيار والمقاسات الخاصة وكراتين الجملة حسب المخزون والخامات وكمية الطلب. إرسال قائمتك يتيح للتاجر الرد بسعر محدّث."
+
+#: patterns/catalog-faq.php:24
+msgid "Does sending a quote request place a confirmed order?"
+msgstr "هل إرسال طلب التسعير يُعدّ طلب شراء مؤكدًا؟"
+
+#: patterns/catalog-faq.php:25
+msgid "No. It prepares a summary of your selected items and quantities for you to review and send. The order is only confirmed after the merchant checks stock and you approve the quote."
+msgstr "لا. إرسال القائمة يجهّز ملخصًا بأصنافك وكمياتك لتراجعه وترسله بنفسك، ولا يتأكد الطلب إلا بعد مراجعة التوافر وموافقتك على السعر."
+
+#: patterns/catalog-faq.php:30
+msgid "Can I include multiple items or two colors of the same design?"
+msgstr "هل يمكنني جمع عدة أصناف أو لونين من نفس التصميم؟"
+
+#: patterns/catalog-faq.php:31
+msgid "Yes. Add each item or option (such as two different fabric colors or widths) with its own quantity so they stay listed clearly on separate lines."
+msgstr "نعم. أضف كل صنف أو اختيار (مثل لونين مختلفين للقماش أو مقاسين) بكميته المستقلة ليظهر كل منهما في سطر واضح."
+
+#: patterns/catalog-faq.php:36
+msgid "What if I am not using WhatsApp on this device?"
+msgstr "ماذا لو لم يكن واتساب مثبتًا على هذا الجهاز؟"
+
+#: patterns/catalog-faq.php:37
+msgid "You can copy the formatted quote summary with one click (when using a compatible quote plugin) or reach out through the merchant’s listed contact page."
+msgstr "يمكنك نسخ نص طلب التسعير المنسّق بضغطة واحدة (عند استخدام إضافة تسعير متوافقة) أو التواصل عبر صفحة التواصل المعلنة."
+
+#: patterns/catalog-inquiry-cta.php:3
+msgctxt "Pattern title"
+msgid "Shared: Catalog inquiry & quote box CTA"
+msgstr "مشترك: صندوق الاستفسار وطلب التسعير"
+
+#: patterns/catalog-inquiry-cta.php:6
+msgctxt "Pattern description"
+msgid "Closing inquiry banner with an editable slot for a quote list plugin, WhatsApp button, or contact form block."
+msgstr "قسم ختامي لدعوة العميل لتجهيز طلبه مع مساحة قابلة لتضمين إضافة التسعير أو نموذج التواصل."
+
+#: patterns/catalog-inquiry-cta.php:18
+msgid "Ready to prepare your quotation request?"
+msgstr "هل أنت جاهز لتجهيز طلب التسعير؟"
+
+#: patterns/catalog-inquiry-cta.php:21
+msgid "Merchants: edit this section in the Block Editor to insert your quote list plugin block, a contact form, or a link to your preferred inquiry channel."
+msgstr "للتاجر: عدّل هذا القسم من محرّر البلوكات لإدراج إضافة قائمة التسعير أو نموذج تواصل أو رابط وسيلة التواصل التي تفضلها."
+
+#: patterns/catalog-inquiry-cta.php:27
+msgid "Browse all products"
+msgstr "تصفّح جميع الأصناف"
+
+#: patterns/catalog-inquiry-cta.php:31
+msgid "Return to top"
+msgstr "العودة للأعلى"
+
+#: patterns/catalog-policies.php:3
+msgctxt "Pattern title"
+msgid "Shared: Quotation & catalog policies"
+msgstr "مشترك: سياسات التسعير والكتالوج"
+
+#: patterns/catalog-policies.php:6
+msgctxt "Pattern description"
+msgid "Editable policy page template covering quote validity, lead time, custom orders, and privacy notice."
+msgstr "نموذج صفحة سياسات قابل للتعديل يشمل صلاحية عرض السعر ومدة التجهيز والخصوصية."
+
+#: patterns/catalog-policies.php:14
+msgid "Sample policy text — edit before publishing"
+msgstr "نص سياسة تجريبي — عدّله قبل النشر"
+
+#: patterns/catalog-policies.php:17
+msgid "Quotation validity"
+msgstr "صلاحية عرض السعر"
+
+#: patterns/catalog-policies.php:20
+msgid "State how long your quoted prices remain valid (for example, 48 hours or 7 days) and note that availability is rechecked at confirmation."
+msgstr "وضّح مدة صلاحية الأسعار المرسلة (مثل 48 ساعة أو 7 أيام) مع الإشارة إلى إعادة تأكيد التوافر عند الاعتماد."
+
+#: patterns/catalog-policies.php:23
+msgid "Lead time & delivery"
+msgstr "مدة التجهيز والتوصيل"
+
+#: patterns/catalog-policies.php:26
+msgid "Explain typical preparation times for in-stock spare parts, made-to-order furniture, and bulk carton orders, plus delivery coverage."
+msgstr "اشرح مدد التجهيز المعتادة لقطع الغيار المتوفرة والأثاث المفصّل وطلبات الجملة بالكرتونة، ونطاق التوصيل المتاح."
+
+#: patterns/catalog-policies.php:29
+msgid "Privacy & messaging"
+msgstr "الخصوصية والمراسلة"
+
+#: patterns/catalog-policies.php:32
+msgid "Inform visitors that when they choose to open WhatsApp from a quote plugin, their prepared item list is handed to WhatsApp for them to review and send. Explain what optional details you request."
+msgstr "أوضح للزائر أنه عند اختياره فتح واتساب من إضافة التسعير، تنتقل قائمة أصنافه المجهّزة إلى واتساب ليراجعها ويرسلها بنفسه، وحدّد البيانات الاختيارية التي تطلبها."
+
+#: patterns/furniture-collection.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Wide collection showcase"
+msgstr "الأثاث: معرض التصميمات الواسع"
+
+#: patterns/furniture-collection.php:6
+msgctxt "Pattern description"
+msgid "Two-column wide photo showcase with minimal card text and “Request price by size” actions. Replace with a live WooCommerce grid filtered by your furniture category."
+msgstr "معرض من عمودين بصور واسعة وتفاصيل مختصرة وزر «اطلب تسعير بالمقاس». استبدله بشبكة ووكومرس الحية لتصنيف الأثاث."
+
+#: patterns/furniture-collection.php:16
+msgid "Selected designs"
+msgstr "تصميمات مختارة"
+
+#: patterns/furniture-collection.php:19
+msgid "Wide photography with only the essential dimensions. Add color and width options as registered WooCommerce product attributes."
+msgstr "صور واسعة مع التفاصيل الأساسية فقط. أضف خيارات العرض واللون كسمات منتج مسجّلة في ووكومرس."
+
+#: patterns/furniture-collection.php:31
+msgid "Tailored beige linen three-seater sofa in living room"
+msgstr "كنبة ثلاثية مفصّلة بقماش كتّان بيج داخل غرفة معيشة"
+
+#: patterns/furniture-collection.php:36
+msgid "Noor tailored sofa"
+msgstr "كنبة نور مفصّلة"
+
+#: patterns/furniture-collection.php:44
+msgid "Shown at 240 cm width · Beige linen · Natural oak base"
+msgstr "معروضة بعرض 240 سم · كتّان بيج · قاعدة خشب بلوط طبيعي"
+
+#: patterns/furniture-collection.php:49
+#: patterns/furniture-collection.php:81
+#: patterns/hero-custom-furniture.php:27
+msgid "Request price by size"
+msgstr "اطلب تسعير بالمقاس"
+
+#: patterns/furniture-collection.php:63
+msgid "Tailored deep olive velvet sofa with walnut base"
+msgstr "كنبة مفصّلة بقماش مخمل زيتوني داكن وأرجل جوز"
+
+#: patterns/furniture-collection.php:68
+msgid "Wadi velvet sofa"
+msgstr "كنبة وادي مخمل"
+
+#: patterns/furniture-collection.php:76
+msgid "Shown at 240 cm width · Olive velvet · Smoked walnut legs"
+msgstr "معروضة بعرض 240 سم · مخمل زيتوني · أرجل جوز مدخن"
+
+#: patterns/furniture-materials-guide.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Fabric & finish swatches"
+msgstr "الأثاث: عينات الخامات والألوان"
+
+#: patterns/furniture-materials-guide.php:6
+msgctxt "Pattern description"
+msgid "Readable visual swatches for sample fabrics and wood finishes so shoppers can match names to registered product options."
+msgstr "عينات بصرية بأسماء مقروءة للأقمشة وتشطيبات الخشب لربطها بخيارات المنتج المسجّلة."
+
+#: patterns/furniture-materials-guide.php:14
+msgid "Sample fabrics & wood finishes"
+msgstr "عينات الخامات وتشطيبات الخشب"
+
+#: patterns/furniture-materials-guide.php:17
+msgid "Actual colors can differ slightly by screen. Match these names to your WooCommerce variation attributes so quotes stay accurate."
+msgstr "قد تختلف درجة اللون قليلًا حسب الشاشة. طابق هذه الأسماء مع سمات المنتج في ووكومرس لتظل طلبات التسعير دقيقة."
+
+#: patterns/furniture-materials-guide.php:32
+msgid "Beige linen"
+msgstr "كتّان بيج"
+
+#: patterns/furniture-materials-guide.php:35
+msgid "Matte woven fabric · Breathable"
+msgstr "نسيج مطفي متين · مريح ومناسب للاستخدام اليومي"
+
+#: patterns/furniture-materials-guide.php:54
+msgid "Olive velvet"
+msgstr "مخمل زيتوني"
+
+#: patterns/furniture-materials-guide.php:57
+msgid "Soft dense pile · Easy spot care"
+msgstr "وبر ناعم كثيف · سهل العناية الموضعية"
+
+#: patterns/furniture-materials-guide.php:76
+msgid "Natural oak"
+msgstr "بلوط طبيعي"
+
+#: patterns/furniture-materials-guide.php:79
+msgid "Clear matte lacquer · Visible grain"
+msgstr "دهان مطفي شفاف · يبرز عروق الخشب"
+
+#: patterns/furniture-materials-guide.php:98
+msgid "Smoked walnut"
+msgstr "جوز مدخن"
+
+#: patterns/furniture-materials-guide.php:101
+msgid "Deep warm brown · Satin seal"
+msgstr "درجة بني دافئة · تشطيب ساتان"
+
+#: patterns/furniture-measurement-table.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Centimeter measurement guide"
+msgstr "الأثاث: دليل المقاسات بالسنتيمتر"
+
+#: patterns/furniture-measurement-table.php:6
+msgctxt "Pattern description"
+msgid "Standard dimensions table in centimeters plus quick measuring tips before sending a custom furniture quote request."
+msgstr "جدول المقاسات القياسية بالسنتيمتر مع تعليمات سريعة لأخذ المقاس قبل طلب التسعير."
+
+#: patterns/furniture-measurement-table.php:18
+msgid "Standard dimensions (cm)"
+msgstr "المقاسات القياسية (سم)"
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Piece type"
+msgstr "نوع القطعة"
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Width (cm)"
+msgstr "العرض (سم)"
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Depth (cm)"
+msgstr "العمق (سم)"
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Height (cm)"
+msgstr "الارتفاع (سم)"
+
+#: patterns/furniture-measurement-table.php:21
+msgid "3-seater sofa"
+msgstr "كنبة 3 مقاعد"
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Dining table (6–8)"
+msgstr "طاولة سفرة (6–8 مقاعد)"
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Upholstered bed"
+msgstr "سرير منجّد"
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Sample dimensions only. Edit to match your workshop standards."
+msgstr "مقاسات تجريبية فقط. عدّلها بما يوافق مقاسات ورشتك أو معرضك."
+
+#: patterns/furniture-measurement-table.php:34
+msgid "How to measure your space"
+msgstr "تعليمات قياس المساحة"
+
+#: patterns/furniture-measurement-table.php:39
+msgid "Measure wall width and leave 15–20 cm clearance on each side."
+msgstr "قِس عرض الحائط واترك مسافة 15–20 سم من كل جانب لراحة الحركة."
+
+#: patterns/furniture-measurement-table.php:42
+msgid "Check doorway, hallway, staircase, and elevator dimensions."
+msgstr "تأكّد من عرض الأبواب والممرات والسلالم والمصعد قبل اعتماد المقاس."
+
+#: patterns/furniture-measurement-table.php:45
+msgid "Add a short note for non-standard widths if your quote plugin supports custom notes."
+msgstr "أضف ملاحظة مختصرة للمقاسات الخاصة إذا أتاحت إضافة التسعير ذلك."
+
+#: patterns/furniture-rooms.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Browse by room"
+msgstr "الأثاث: التصنيف حسب الغرف"
+
+#: patterns/furniture-rooms.php:6
+msgctxt "Pattern description"
+msgid "Minimal three-column room grid (living room, dining room, bedroom) with generous spacing and wide imagery."
+msgstr "شبكة هادئة من ثلاثة أعمدة للتصنيف حسب الغرف (المعيشة، السفرة، النوم)."
+
+#: patterns/furniture-rooms.php:18
+#: patterns/hero-custom-furniture.php:30
+msgid "Browse by room"
+msgstr "تصفّح حسب الغرفة"
+
+#: patterns/furniture-rooms.php:28
+msgid "Living room with a custom olive velvet sofa"
+msgstr "غرفة معيشة تضم كنبة مخمل زيتوني مفصّلة"
+
+#: patterns/furniture-rooms.php:31
+msgid "Sofas & living rooms"
+msgstr "الكنب وغرف المعيشة"
+
+#: patterns/furniture-rooms.php:34
+msgid "200 to 300 cm widths · Linen & velvet"
+msgstr "عروض من 200 إلى 300 سم · كتّان ومخمل"
+
+#: patterns/furniture-rooms.php:46
+msgid "Natural oak dining table and six upholstered chairs in a bright room"
+msgstr "طاولة سفرة من خشب البلوط الطبيعي مع ستة كراسي منجّدة"
+
+#: patterns/furniture-rooms.php:49
+msgid "Dining tables & sets"
+msgstr "السفرة والطاولات"
+
+#: patterns/furniture-rooms.php:52
+msgid "6 to 10 seats · Natural oak & walnut"
+msgstr "من 6 إلى 10 مقاعد · بلوط وجوز"
+
+#: patterns/furniture-rooms.php:64
+msgid "Serene bedroom with upholstered bed frame and oak nightstands"
+msgstr "غرفة نوم هادئة بسرير منجّد وكومود خشب بلوط"
+
+#: patterns/furniture-rooms.php:67
+msgid "Bedrooms & beds"
+msgstr "غرف النوم والأسرّة"
+
+#: patterns/furniture-rooms.php:70
+msgid "160 to 200 cm mattresses · Matching storage"
+msgstr "لمراتب 160 إلى 200 سم · وحدات متناسقة"
+
+#: patterns/hero-auto-parts.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: Search-first hero"
+msgstr "قطع الغيار: مقدمة البحث أولًا"
+
+#: patterns/hero-auto-parts.php:6
+msgctxt "Pattern description"
+msgid "Opening banner putting part name and SKU search first, with a quick vehicle-filter slot and a “Don’t know the part number?” path."
+msgstr "واجهة افتتاحية تضع البحث بالاسم أو رقم القطعة في المقدمة مع مسار «مش عارف رقم القطعة؟»."
+
+#: patterns/hero-auto-parts.php:20
+msgid "Auto parts catalog · Quotation by part code"
+msgstr "كتالوج قطع الغيار · تسعير برقم القطعة"
+
+#: patterns/hero-auto-parts.php:24
+msgid "Looking for a spare part? Start with its name or part number"
+msgstr "بتدوّر على قطعة غيار؟ ابدأ باسمها أو رقمها"
+
+#: patterns/hero-auto-parts.php:28
+msgid "Search by part name or SKU, check specifications and availability, and collect the parts you need for one clear price quote."
+msgstr "ابحث باسم القطعة أو كودها، راجع المواصفات وحالة التوافر، واجمع القطع المطلوبة في طلب تسعير واحد واضح."
+
+#: patterns/hero-auto-parts.php:34
+msgid "Search by part name or SKU"
+msgstr "ابحث باسم القطعة أو رقمها (SKU)"
+
+#: patterns/hero-auto-parts.php:34
+#: patterns/hero-auto-parts.php:36
+msgid "Example: clutch kit or DEMO-CL01"
+msgstr "مثال: طقم دبرياج أو DEMO-CL01"
+
+#: patterns/hero-auto-parts.php:34
+#: patterns/hero-auto-parts.php:36
+msgid "Find part"
+msgstr "ابحث عن القطعة"
+
+#: patterns/hero-auto-parts.php:36
+msgid "Search by part name or code"
+msgstr "ابحث باسم القطعة أو كودها"
+
+#: patterns/hero-auto-parts.php:44
+msgid "Browse by system"
+msgstr "تصفّح الأقسام"
+
+#: patterns/hero-auto-parts.php:57
+msgid "Unbranded automotive clutch kit including pressure plate, disc, and release bearing"
+msgstr "طقم دبرياج سيارة بدون شعارات يشمل الديسك والأسطوانة والبلية"
+
+#: patterns/hero-custom-furniture.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Room-led editorial hero"
+msgstr "الأثاث: مقدمة بصورة غرفة"
+
+#: patterns/hero-custom-furniture.php:6
+msgctxt "Pattern description"
+msgid "Calm, spacious opening with interior room photography and a headline focused on made-to-order sizing and quotation."
+msgstr "واجهة هادئة بمساحات مريحة تبدأ بصورة أثاث داخل غرفة وتركّز على التفصيل حسب المقاس."
+
+#: patterns/hero-custom-furniture.php:16
+msgid "Made to order · Tailored dimensions & fabrics"
+msgstr "تفصيل حسب الطلب · مقاسات وخامات باختيارك"
+
+#: patterns/hero-custom-furniture.php:19
+msgid "Choose the design you like and request its price in your size"
+msgstr "اختار التصميم اللي يعجبك واطلب سعره بمقاسك"
+
+#: patterns/hero-custom-furniture.php:22
+msgid "Explore calm, customizable pieces by room. Pick your registered width, fabric, and finish, then ask for a tailored quotation."
+msgstr "تصفّح القطع القابلة للتفصيل حسب الغرفة، اختر العرض والخامة واللون من الخيارات المسجّلة، ثم اطلب عرض سعر لمقاسك."
+
+#: patterns/hero-custom-furniture.php:38
+msgid "Sunlit modern living room with a bespoke beige linen three-seater sofa on a natural oak base"
+msgstr "غرفة معيشة مشرقة تضم كنبة ثلاثية من الكتّان البيج على قاعدة بلوط طبيعي"
+
+#: patterns/hero-wholesale-supplies.php:3
+msgctxt "Pattern title"
+msgid "Wholesale supplies: Compact B2B hero"
+msgstr "توريدات الجملة: مقدمة عملية"
+
+#: patterns/hero-wholesale-supplies.php:6
+msgctxt "Pattern description"
+msgid "Fast, practical opening for restaurants and cafes with search, jump links to cups/containers/bags, and a quick-order table shortcut."
+msgstr "واجهة عملية للمطاعم والكافيهات مع البحث وروابط سريعة للأكواب والعبوات والأكياس وجدول الطلب السريع."
+
+#: patterns/hero-wholesale-supplies.php:20
+msgid "Wholesale B2B catalog · Carton-based quotation"
+msgstr "كتالوج توريدات الجملة · طلبات بالكرتونة"
+
+#: patterns/hero-wholesale-supplies.php:23
+msgid "Build your supply list and request wholesale pricing"
+msgstr "جهّز قائمة توريداتك واطلب سعر الجملة"
+
+#: patterns/hero-wholesale-supplies.php:26
+msgid "Compare item codes, capacities, pieces per carton, and minimum order quantities on one screen, then send your carton list."
+msgstr "قارن أكواد الأصناف والسعات وعدد القطع في الكرتونة والحد الأدنى للطلب من شاشة واحدة، ثم أرسل قائمتك."
+
+#: patterns/hero-wholesale-supplies.php:30
+#: patterns/hero-wholesale-supplies.php:32
+msgid "Search wholesale supplies"
+msgstr "ابحث في توريدات الجملة"
+
+#: patterns/hero-wholesale-supplies.php:30
+#: patterns/hero-wholesale-supplies.php:32
+msgid "Search by SKU, cup size, or container..."
+msgstr "ابحث بالكود أو مقاس الكوب أو نوع العبوة..."
+
+#: patterns/hero-wholesale-supplies.php:30
+#: patterns/hero-wholesale-supplies.php:32
+#: patterns/hidden-search-box.php:13
+#: patterns/hidden-search-box.php:15
+msgid "Search"
+msgstr "بحث"
+
+#: patterns/hero-wholesale-supplies.php:38
+msgid "Open quick-order table"
+msgstr "افتح جدول الطلب السريع"
+
+#: patterns/hero-wholesale-supplies.php:41
+msgid "Browse categories"
+msgstr "تصفّح الأقسام"
+
+#: patterns/hero-wholesale-supplies.php:51
+msgid "Unbranded kraft takeaway food boxes, paper coffee cups with lids, and kraft carrier bags"
+msgstr "عبوات طعام ورقية كرافت وأكواب قهوة ورقية بأغطية وأكياس تغليف بدون شعارات"
+
+#: patterns/hidden-404.php:3
+msgctxt "Pattern title"
+msgid "404 page content"
+msgstr "محتوى صفحة 404"
+
+#: patterns/hidden-404.php:16
+msgid "We could not find that page or item"
+msgstr "لم نتمكن من العثور على هذه الصفحة أو الصنف"
+
+#: patterns/hidden-404.php:19
+msgid "The link may have moved, or the item code may have changed. Search the catalog below or go back to the home page."
+msgstr "ربما تم نقل الرابط أو تعديل كود الصنف. ابحث في الكتالوج أدناه أو عد إلى الصفحة الرئيسية."
+
+#: patterns/hidden-404.php:25
+msgid "Go to home page"
+msgstr "العودة للرئيسية"
+
+#: patterns/hidden-blog-heading.php:3
+msgctxt "Pattern title"
+msgid "Blog heading"
+msgstr "عنوان المدونة"
+
+#: patterns/hidden-blog-heading.php:13
+msgid "Latest articles & catalog updates"
+msgstr "أحدث المقالات وتحديثات الكتالوج"
+
+#: patterns/hidden-blog-heading.php:16
+msgid "Guides, new arrivals, and product notes published on this site."
+msgstr "أدلة الاستخدام والأصناف الجديدة والملاحظات المنشورة على الموقع."
+
+#: patterns/hidden-footer-catalog.php:3
+msgctxt "Pattern title"
+msgid "Full catalog footer"
+msgstr "فوتر الكتالوج الكامل"
+
+#: patterns/hidden-footer-catalog.php:37
+msgid "Browse products by code, category, and specifications, then request a clear quotation tailored to your quantities."
+msgstr "تصفّح الأصناف حسب الكود والقسم والمواصفات، ثم اطلب عرض سعر واضحًا وفق كمياتك."
+
+#: patterns/hidden-footer-catalog.php:45
+msgid "Catalog links"
+msgstr "روابط الكتالوج"
+
+#: patterns/hidden-footer-catalog.php:47
+msgid "Footer navigation"
+msgstr "قائمة الفوتر"
+
+#: patterns/hidden-footer-catalog.php:55
+msgid "Policies"
+msgstr "السياسات"
+
+#: patterns/hidden-footer-catalog.php:73
+msgid "Quotations & support"
+msgstr "التسعير وخدمة العملاء"
+
+#: patterns/hidden-footer-catalog.php:76
+msgid "Replace this text in the Site Editor with your working hours, showroom city, and quotation response window."
+msgstr "استبدل هذا النص من محرّر الموقع بمواعيد العمل والمدينة ومدة الرد على طلبات التسعير."
+
+#: patterns/hidden-footer-catalog.php:79
+msgid "Saturday – Thursday · 9:00 – 18:00"
+msgstr "السبت – الخميس · 9:00 – 18:00"
+
+#: patterns/hidden-footer-catalog.php:99
+#: patterns/hidden-footer-minimal.php:19
+msgid "· All rights reserved."
+msgstr "· جميع الحقوق محفوظة."
+
+#: patterns/hidden-footer-catalog.php:105
+msgid "Built with Talab Catalog"
+msgstr "مصمّم بقالب طلب كتالوج"
+
+#: patterns/hidden-footer-minimal.php:3
+msgctxt "Pattern title"
+msgid "Minimal footer"
+msgstr "فوتر مختصر"
+
+#: patterns/hidden-header-campaign.php:3
+msgctxt "Pattern title"
+msgid "Campaign header (minimal)"
+msgstr "هيدر مختصر للإعلانات"
+
+#: patterns/hidden-header-campaign.php:26
+#: patterns/hidden-wc-empty-catalog.php:21
+msgid "Back to home"
+msgstr "العودة للرئيسية"
+
+#: patterns/hidden-header-catalog.php:3
+msgctxt "Pattern title"
+msgid "Full catalog header"
+msgstr "هيدر الكتالوج الكامل"
+
+#: patterns/hidden-header-catalog.php:31
+msgid "Browse catalog"
+msgstr "تصفّح الكتالوج"
+
+#: patterns/hidden-no-results.php:3
+msgctxt "Pattern title"
+msgid "No results found"
+msgstr "لا توجد نتائج"
+
+#: patterns/hidden-no-results.php:15
+msgid "No matching items found"
+msgstr "لم يتم العثور على أصناف مطابقة"
+
+#: patterns/hidden-no-results.php:18
+msgid "Try a shorter keyword, double-check the part number or SKU, or browse the main catalog."
+msgstr "جرّب كلمة أقصر، أو راجع رقم القطعة / الكود، أو تصفّح الكتالوج الرئيسي."
+
+#: patterns/hidden-no-results.php:24
+msgid "View all products"
+msgstr "عرض جميع المنتجات"
+
+#: patterns/hidden-no-results.php:28
+msgid "Return to home"
+msgstr "العودة للرئيسية"
+
+#: patterns/hidden-search-box.php:3
+msgctxt "Pattern title"
+msgid "Catalog search box"
+msgstr "مربع بحث الكتالوج"
+
+#: patterns/hidden-search-box.php:13
+msgid "Search catalog"
+msgstr "ابحث في الكتالوج"
+
+#: patterns/hidden-search-box.php:13
+msgid "Search by item name or SKU..."
+msgstr "ابحث باسم الصنف أو الكود (SKU)..."
+
+#: patterns/hidden-search-box.php:15
+msgid "Search site"
+msgstr "ابحث في الموقع"
+
+#: patterns/hidden-search-box.php:15
+msgid "Search by keyword or part number..."
+msgstr "ابحث بكلمة أو رقم القطعة..."
+
+#: patterns/hidden-wc-empty-catalog.php:3
+msgctxt "Pattern title"
+msgid "Empty WooCommerce catalog state"
+msgstr "حالة كتالوج ووكومرس الفارغ"
+
+#: patterns/hidden-wc-empty-catalog.php:13
+msgid "No products published in this section yet"
+msgstr "لا توجد منتجات منشورة في هذا القسم بعد"
+
+#: patterns/hidden-wc-empty-catalog.php:16
+msgid "Add products and assign them to categories in WooCommerce, or check another category in the catalog."
+msgstr "أضف المنتجات واربطها بالتصنيفات داخل ووكومرس، أو تصفّح قسمًا آخر في الكتالوج."
+
+#: patterns/page-auto-parts.php:3
+msgctxt "Pattern title"
+msgid "Full demo: Auto parts catalog"
+msgstr "ديمو كامل: كتالوج قطع غيار السيارات"
+
+#: patterns/page-auto-parts.php:9
+msgctxt "Pattern description"
+msgid "Search-first auto parts starter catalog: hero with name and SKU search, vehicle-system categories, scannable sample parts list with LTR codes, compatibility table, part-number helper, quote steps, FAQ, and inquiry CTA."
+msgstr "صفحة بداية كاملة لقطع غيار السيارات: مقدمة بحث بالاسم والكود، وأقسام الأنظمة، وقائمة قطع تجريبية، وجدول توافق، ومسار الاستفسار، وخطوات التسعير، والأسئلة الشائعة."
+
+#: patterns/page-custom-furniture.php:3
+msgctxt "Pattern title"
+msgid "Full demo: Custom furniture catalog"
+msgstr "ديمو كامل: كتالوج الأثاث والتفصيل"
+
+#: patterns/page-custom-furniture.php:9
+msgctxt "Pattern description"
+msgid "Editorial custom furniture starter catalog: room-led hero, browse by room, wide sofa and dining gallery, readable fabric and wood swatches, centimeter measurement guide, quote steps, FAQ, and inquiry CTA."
+msgstr "صفحة بداية كاملة للأثاث حسب الطلب: مقدمة بصورة غرفة، وتصنيف حسب الغرف، ومعرض واسع، وعينات خامات، ودليل مقاسات بالسنتيمتر، وخطوات التسعير، والأسئلة الشائعة."
+
+#: patterns/page-wholesale-supplies.php:3
+msgctxt "Pattern title"
+msgid "Full demo: Wholesale supplies catalog"
+msgstr "ديمو كامل: كتالوج توريدات الجملة"
+
+#: patterns/page-wholesale-supplies.php:9
+msgctxt "Pattern description"
+msgid "B2B wholesale supplies starter catalog for restaurants and cafes: compact hero with search, cups/containers/bags categories, desktop quick-order table with carton units and MOQ, packing terms, quote steps, and inquiry CTA."
+msgstr "صفحة بداية كاملة لتوريدات المطاعم والكافيهات: مقدمة بحث، وأقسام الأكواب والعبوات والأكياس، وجدول طلب سريع بالكرتونة، وملاحظات التعبئة، وخطوات التسعير."
+
+#: patterns/product-detail-auto.php:3
+msgctxt "Pattern title"
+msgid "Product layout: Auto parts"
+msgstr "تخطيط منتج: قطع غيار السيارات"
+
+#: patterns/product-detail-auto.php:7
+msgctxt "Pattern description"
+msgid "Dynamic WooCommerce single-product layout tailored for auto parts, highlighting LTR SKU, stock status, specs, and compatibility guidance."
+msgstr "تخطيط منتج ووكومرس ديناميكي لقطع الغيار يبرز كود القطعة باتجاه LTR والتوافر والمواصفات وإرشاد الاستفسار."
+
+#: patterns/product-detail-auto.php:30
+msgid "Spare part · Verify fitment before ordering"
+msgstr "قطعة غيار · تحقّق من التوافق قبل التأكيد"
+
+#: patterns/product-detail-furniture.php:3
+msgctxt "Pattern title"
+msgid "Product layout: Custom furniture"
+msgstr "تخطيط منتج: الأثاث والتفصيل"
+
+#: patterns/product-detail-furniture.php:7
+msgctxt "Pattern description"
+msgid "Dynamic WooCommerce single-product layout tailored for custom furniture with a wide gallery, registered variation selectors, and centimeter measurement guide."
+msgstr "تخطيط منتج ووكومرس ديناميكي للأثاث بمعرض صور واسع ومحددات الاختيارات المسجّلة ودليل القياس بالسنتيمتر."
+
+#: patterns/product-detail-furniture.php:30
+msgid "Made to order · Select size & fabric"
+msgstr "تفصيل حسب الطلب · اختر المقاس والخامة"
+
+#: patterns/product-detail-wholesale.php:3
+msgctxt "Pattern title"
+msgid "Product layout: Wholesale supplies"
+msgstr "تخطيط منتج: توريدات الجملة"
+
+#: patterns/product-detail-wholesale.php:7
+msgctxt "Pattern description"
+msgid "Dynamic WooCommerce single-product layout tailored for wholesale packaging items with SKU prominence, packing details, and ordering notes."
+msgstr "تخطيط منتج ووكومرس ديناميكي لتوريدات التغليف يبرز الكود وتفاصيل التعبئة بالكرتونة وملاحظات الطلب."
+
+#: patterns/product-detail-wholesale.php:30
+msgid "Wholesale supply · Ordered by carton"
+msgstr "توريدات جملة · يُطلب بالكرتونة"
+
+#: patterns/quote-steps.php:3
+msgctxt "Pattern title"
+msgid "Shared: How quotation works (3 steps)"
+msgstr "مشترك: خطوات طلب التسعير (3 خطوات)"
+
+#: patterns/quote-steps.php:6
+msgctxt "Pattern description"
+msgid "Simple three-step overview explaining how visitors browse, pick quantities/options, and send a quotation request."
+msgstr "شرح موجز من ثلاث خطوات لكيفية تصفّح الأصناف واختيار الكميات وإرسال طلب التسعير."
+
+#: patterns/quote-steps.php:14
+msgid "How requesting a quote works"
+msgstr "كيف تطلب عرض سعر؟"
+
+#: patterns/quote-steps.php:17
+msgid "Three quick steps — no account creation required."
+msgstr "ثلاث خطوات سريعة من دون الحاجة لإنشاء حساب."
+
+#: patterns/quote-steps.php:30
+msgid "1. Find your items"
+msgstr "1. ابحث عن الأصناف"
+
+#: patterns/quote-steps.php:33
+msgid "Search by name or SKU, or browse categories to check codes, specs, and availability."
+msgstr "ابحث بالاسم أو الكود، أو تصفّح الأقسام لمراجعة المواصفات وحالة التوافر."
+
+#: patterns/quote-steps.php:48
+msgid "2. Choose options & quantities"
+msgstr "2. حدّد الاختيارات والكميات"
+
+#: patterns/quote-steps.php:51
+msgid "Add multiple items with their exact size, color, unit, and quantity in one combined list."
+msgstr "أضف أكثر من صنف بالمقاس أو اللون أو الوحدة والكمية المطلوبة في قائمة واحدة."
+
+#: patterns/quote-steps.php:66
+msgid "3. Review & send"
+msgstr "3. راجع وأرسل الطلب"
+
+#: patterns/quote-steps.php:69
+msgid "Review the prepared summary, then open WhatsApp or copy the text to send it yourself (requires a quote plugin)."
+msgstr "راجع الملخص المجهّز ثم افتح واتساب أو انسخ النص لإرساله بنفسك (يتطلب إضافة تسعير متوافقة)."
+
+#: patterns/wc-products-grid.php:3
+msgctxt "Pattern title"
+msgid "Live WooCommerce products grid"
+msgstr "شبكة منتجات ووكومرس الحية"
+
+#: patterns/wc-products-grid.php:6
+msgctxt "Pattern description"
+msgid "Dynamic WooCommerce Product Collection grid with SKU, stock status, price, button, and empty state. Filter it by your chosen category in the block sidebar."
+msgstr "شبكة Product Collection ديناميكية تعرض الكود والتوافر والسعر والزر وحالة الفراغ. صفّها حسب التصنيف من الشريط الجانبي."
+
+#: patterns/wc-products-grid.php:14
+msgid "Catalog items"
+msgstr "أصناف الكتالوج"
+
+#: patterns/wholesale-categories.php:3
+msgctxt "Pattern title"
+msgid "Wholesale supplies: Packaging categories"
+msgstr "توريدات الجملة: أقسام التغليف"
+
+#: patterns/wholesale-categories.php:6
+msgctxt "Pattern description"
+msgid "Three packaging supply categories: cups, food containers, and packaging bags."
+msgstr "ثلاثة أقسام لتوريدات التغليف: الأكواب وعبوات الطعام وأكياس التغليف."
+
+#: patterns/wholesale-categories.php:18
+msgid "Supply departments"
+msgstr "أقسام التوريدات"
+
+#: patterns/wholesale-categories.php:28
+msgid "Stacks of blank white and kraft double-wall paper coffee cups with snap lids"
+msgstr "أكواب قهوة ورقية مزدوجة الجدار سادة باللون الأبيض والكرافت مع أغطية"
+
+#: patterns/wholesale-categories.php:31
+msgid "Cups & lids"
+msgstr "الأكواب والأغطية"
+
+#: patterns/wholesale-categories.php:34
+msgid "Hot double-wall and cold cups · Ordered by carton."
+msgstr "أكواب مشروبات ساخنة وباردة · الطلب بالكرتونة."
+
+#: patterns/wholesale-categories.php:37
+msgid "Browse cups"
+msgstr "تصفّح الأكواب"
+
+#: patterns/wholesale-categories.php:49
+msgid "Blank kraft takeaway food boxes and salad bowls with clear lids"
+msgstr "عبوات طعام تيك أواي كرافت وبولات سلطة بأغطية شفافة سادة"
+
+#: patterns/wholesale-categories.php:52
+msgid "Food containers"
+msgstr "عبوات الطعام"
+
+#: patterns/wholesale-categories.php:55
+msgid "Kraft meal boxes, clamshells, and bowls · Ordered by carton."
+msgstr "علب وجبات كرافت وبولات سلطة · الطلب بالكرتونة."
+
+#: patterns/wholesale-categories.php:58
+msgid "Browse food containers"
+msgstr "تصفّح عبوات الطعام"
+
+#: patterns/wholesale-categories.php:70
+msgid "Blank kraft and white paper carrier bags with twisted handles"
+msgstr "أكياس ورق كرافت وبيضاء سادة بيد مبرومة"
+
+#: patterns/wholesale-categories.php:73
+msgid "Packaging bags"
+msgstr "أكياس التغليف"
+
+#: patterns/wholesale-categories.php:76
+msgid "Twisted-handle kraft and takeaway bags · Ordered by carton."
+msgstr "أكياس كرافت وتيك أواي · الطلب بالكرتونة."
+
+#: patterns/wholesale-categories.php:79
+msgid "Browse packaging bags"
+msgstr "تصفّح أكياس التغليف"
+
+#: patterns/wholesale-quick-order-table.php:3
+msgctxt "Pattern title"
+msgid "Wholesale supplies: Quick-order sample table"
+msgstr "توريدات الجملة: جدول طلب سريع تجريبي"
+
+#: patterns/wholesale-quick-order-table.php:6
+msgctxt "Pattern description"
+msgid "Scannable desktop table showing SKU, capacity, order unit (carton), pieces per carton, and minimum quantity. Scrolls cleanly on small screens; replace with a live quick-order plugin block for interactive quantities."
+msgstr "جدول سريع للكمبيوتر يعرض الكود والسعة ووحدة الكرتونة وعدد القطع والحد الأدنى. استبدله بإضافة طلب سريع لتعديل الكميات حيًا."
+
+#: patterns/wholesale-quick-order-table.php:18
+msgid "Quick-order sample sheet"
+msgstr "نموذج جدول الطلب السريع"
+
+#: patterns/wholesale-quick-order-table.php:21
+msgid "Quantities are quoted per carton. The column “Pieces / carton” is informational and kept separate from your requested carton count."
+msgstr "تُسعّر الكميات بالكرتونة. عمود «عدد القطع / كرتونة» توضيحي فقط ويبقى مفصولًا عن عدد الكراتين المطلوبة."
+
+#: patterns/wholesale-quick-order-table.php:28
+msgid "Request wholesale price"
+msgstr "اطلب سعر الجملة"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "SKU"
+msgstr "الكود"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Item"
+msgstr "الصنف"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Capacity / size"
+msgstr "السعة / المقاس"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Order unit"
+msgstr "وحدة الطلب"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Pieces / carton"
+msgstr "القطع / كرتونة"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Min. order"
+msgstr "الحد الأدنى"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Double-wall paper coffee cup"
+msgstr "كوب قهوة ورقي مزدوج الجدار"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Carton"
+msgstr "كرتونة"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "1 carton"
+msgstr "1 كرتونة"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Kraft takeaway meal box"
+msgstr "عبوة طعام كرافت تيك أواي"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Kraft carrier bag (twisted handle)"
+msgstr "شنطة ورق كرافت (يد مبرومة)"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "2 cartons"
+msgstr "2 كرتونة"
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Sample sheet only. Replace with your own SKUs or an interactive quick-order plugin block when collecting live carton quantities."
+msgstr "جدول تجريبي فقط. استبدله بأكوادك الفعلية أو بإضافة طلب سريع تفاعلية عند استقبال كميات الكراتين."
+
+#: patterns/wholesale-supply-terms.php:3
+msgctxt "Pattern title"
+msgid "Wholesale supplies: Packing & ordering notes"
+msgstr "توريدات الجملة: ملاحظات التعبئة والطلب"
+
+#: patterns/wholesale-supply-terms.php:6
+msgctxt "Pattern description"
+msgid "Clear operational notes for B2B buyers covering order units, carton count vs piece count, and quotation validity."
+msgstr "ملاحظات تشغيلية واضحة لمشتري الجملة حول وحدات الطلب والفصل بين الكراتين والقطع وصلاحية العرض."
+
+#: patterns/wholesale-supply-terms.php:23
+msgid "Clear carton units"
+msgstr "وضوح وحدة الكرتونة"
+
+#: patterns/wholesale-supply-terms.php:26
+msgid "Every row states the ordering unit (carton) separately from how many pieces are packed inside, reducing mix-ups during ordering."
+msgstr "يوضح كل صف وحدة الطلب (كرتونة) بشكل منفصل عن عدد القطع بداخلها لتفادي أي لبس أثناء الطلب."
+
+#: patterns/wholesale-supply-terms.php:41
+msgid "Minimum quantities"
+msgstr "الحد الأدنى للطلب"
+
+#: patterns/wholesale-supply-terms.php:44
+msgid "Edit the minimum order quantity per SKU in your table or quote plugin. Only display volume pricing if you have configured it."
+msgstr "عدّل الحد الأدنى لكل صنف في الجدول أو إضافة التسعير. لا تعرض شرائح أسعار أو خصومات إلا إذا كانت مهيّأة لديك."
+
+#: patterns/wholesale-supply-terms.php:59
+msgid "Written confirmation"
+msgstr "تأكيد مكتوب قبل التوريد"
+
+#: patterns/wholesale-supply-terms.php:62
+msgid "Sending a quote request starts a conversation and does not place a binding purchase order until confirmed by your supplier."
+msgstr "إرسال طلب التسعير يبدأ محادثة للتسعير ولا يُعدّ أمر شراء ملزمًا إلا بعد تأكيد المورّد."
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Base background"
+msgstr "الخلفية الأساسية"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Card surface"
+msgstr "سطح البطاقات"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Main text"
+msgstr "النص الرئيسي"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Secondary text"
+msgstr "النص الثانوي"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Borders and dividers"
+msgstr "الحدود والفواصل"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Primary color (brand)"
+msgstr "اللون الأساسي"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Primary color on hover"
+msgstr "اللون الأساسي عند التمرير"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Secondary highlight"
+msgstr "لون التمييز الثانوي"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Soft accent tint"
+msgstr "تمييز ناعم"
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Alert and unavailable"
+msgstr "التنبيه وعدم التوافر"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft card shadow"
+msgstr "ظل بطاقة خفيف"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Elevated panel shadow"
+msgstr "ظل لوحة بارزة"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra small"
+msgstr "صغير جدًا"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "صغير"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr "متوسط"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "كبير"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Spacious"
+msgstr "واسع"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Full section"
+msgstr "قسم كامل"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Cairo"
+msgstr "Cairo (كايرو)"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Tajawal"
+msgstr "Tajawal (تجوال)"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "IBM Plex Sans Arabic"
+msgstr "IBM Plex Sans Arabic"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "صغير"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Regular"
+msgstr "عادي"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "كبير"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section heading"
+msgstr "عنوان قسم"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Main heading"
+msgstr "عنوان رئيسي"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Full catalog header"
+msgstr "هيدر الكتالوج الكامل"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Campaign header (minimal)"
+msgstr "هيدر مختصر للإعلانات"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Full catalog footer"
+msgstr "فوتر الكتالوج الكامل"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Minimal footer"
+msgstr "فوتر مختصر"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Catalog page (full header and footer)"
+msgstr "صفحة كتالوج (هيدر وفوتر كاملان)"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Campaign showcase (minimal header)"
+msgstr "صفحة عرض مختصرة للإعلانات"
+
+#: styles/01-furniture-olive.json
+msgctxt "Style variation name"
+msgid "Ivory and olive (custom furniture)"
+msgstr "عاجي وزيتوني (الأثاث والتفصيل)"
+
+#: styles/02-wholesale-petrol.json
+msgctxt "Style variation name"
+msgid "Petrol and kraft (wholesale supplies)"
+msgstr "بترولي وكرافت (توريدات الجملة)"
+
+#: styles/03-workshop-dark.json
+msgctxt "Style variation name"
+msgid "Dark showroom (dark mode)"
+msgstr "معرض داكن (الوضع الداكن)"
+
+#: styles/04-industrial-slate.json
+msgctxt "Style variation name"
+msgid "Industrial slate (equipment and tools)"
+msgstr "رمادي صناعي (المعدات والأدوات)"
+
+#: styles/05-warm-terracotta.json
+msgctxt "Style variation name"
+msgid "Warm terracotta (decor and kitchens)"
+msgstr "تراكوتا دافئ (الديكور والمطابخ)"
+
+#: styles/blocks/section-accent.json
+msgctxt "Style variation name"
+msgid "Soft accent band"
+msgstr "خلفية تمييز ناعمة"
+
+#: styles/blocks/section-dark.json
+msgctxt "Style variation name"
+msgid "High-contrast panel"
+msgstr "لوحة عالية التباين"
+
+#: styles/blocks/section-highlight.json
+msgctxt "Style variation name"
+msgid "Highlighted callout box"
+msgstr "صندوق بارز بإطار"
+
+#: styles/blocks/section-surface.json
+msgctxt "Style variation name"
+msgid "Soft surface"
+msgstr "سطح ناعم"
+
+#: styles/typography/cairo.json
+msgctxt "Style variation name"
+msgid "Cairo (default)"
+msgstr "Cairo (افتراضي)"
+
+#: styles/typography/ibm-plex-arabic.json
+msgctxt "Style variation name"
+msgid "IBM Plex Sans Arabic (technical, for parts and wholesale)"
+msgstr "IBM Plex Sans Arabic (تقني لقطع الغيار والجملة)"
+
+#: styles/typography/tajawal.json
+msgctxt "Style variation name"
+msgid "Tajawal (calm, for furniture and showrooms)"
+msgstr "Tajawal (هادئ للأثاث والمعارض)"

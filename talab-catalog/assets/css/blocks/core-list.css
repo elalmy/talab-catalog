@@ -1,0 +1,31 @@
+/* Talab Catalog — Per-block CSS: core/list */
+.wp-block-list.is-style-check-list {
+	list-style: none;
+	padding-inline-start: 0;
+	display: grid;
+	gap: 0.65rem;
+}
+
+.wp-block-list.is-style-check-list li {
+	position: relative;
+	padding-inline-start: 1.9rem;
+	line-height: 1.65;
+}
+
+.wp-block-list.is-style-check-list li::before {
+	content: "\2713";
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0.2rem;
+	width: 20px;
+	height: 20px;
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--primary-dark);
+	font-weight: 800;
+	font-size: 0.78rem;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	line-height: 1;
+}

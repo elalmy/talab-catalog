@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Industrial slate (equipment and tools)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Base background", "color": "#FFFFFF" },
+				{ "slug": "surface", "name": "Card surface", "color": "#F4F5F6" },
+				{ "slug": "contrast", "name": "Main text", "color": "#181A1F" },
+				{ "slug": "muted", "name": "Secondary text", "color": "#4F545E" },
+				{ "slug": "outline", "name": "Borders and dividers", "color": "#D6DAE0" },
+				{ "slug": "primary", "name": "Primary color (brand)", "color": "#2B3440" },
+				{ "slug": "primary-dark", "name": "Primary color on hover", "color": "#1A2028" },
+				{ "slug": "secondary", "name": "Secondary highlight", "color": "#0F6E43" },
+				{ "slug": "accent", "name": "Soft accent tint", "color": "#ECEFF2" },
+				{ "slug": "danger", "name": "Alert and unavailable", "color": "#B91C1C" }
+			]
+		}
+	}
+}

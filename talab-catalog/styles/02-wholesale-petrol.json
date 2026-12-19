@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Petrol and kraft (wholesale supplies)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Base background", "color": "#FFFFFF" },
+				{ "slug": "surface", "name": "Card surface", "color": "#F3F6F7" },
+				{ "slug": "contrast", "name": "Main text", "color": "#10242A" },
+				{ "slug": "muted", "name": "Secondary text", "color": "#465B62" },
+				{ "slug": "outline", "name": "Borders and dividers", "color": "#D3DFE2" },
+				{ "slug": "primary", "name": "Primary color (brand)", "color": "#0E5A68" },
+				{ "slug": "primary-dark", "name": "Primary color on hover", "color": "#09414C" },
+				{ "slug": "secondary", "name": "Secondary highlight", "color": "#A34A08" },
+				{ "slug": "accent", "name": "Soft accent tint", "color": "#E5F2F4" },
+				{ "slug": "danger", "name": "Alert and unavailable", "color": "#B91C1C" }
+			]
+		}
+	}
+}

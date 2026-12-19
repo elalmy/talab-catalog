@@ -1,0 +1,1714 @@
+# Copyright (C) 2026 Ahmed Abdelhamed
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-19T05:34:38+00:00\n"
+"Project-Id-Version: Talab Catalog 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/talab-catalog\n"
+"X-Domain: talab-catalog\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+#: inc/admin-guide.php:25
+msgid "Talab Catalog"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://ahmed-abdelhamed.com/talab-catalog/"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "Talab Catalog is a lightweight WordPress block theme for product catalogs and businesses that sell by quotation. It includes three editable starter pages for auto parts, made-to-order furniture and wholesale supplies. Designed for Arabic and English, it supports right-to-left layouts, locally hosted fonts and WooCommerce. Collecting quote requests and preparing WhatsApp messages requires a compatible plugin."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Ahmed Abdelhamed"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://ahmed-abdelhamed.com/"
+msgstr ""
+
+#: functions.php:165
+msgid "Secondary accent button"
+msgstr ""
+
+#: functions.php:173
+msgid "Bordered catalog card"
+msgstr ""
+
+#: functions.php:181
+msgid "Minimal editorial card"
+msgstr ""
+
+#: functions.php:189
+msgid "Part code / SKU (LTR)"
+msgstr ""
+
+#: functions.php:197
+msgid "Soft highlight badge"
+msgstr ""
+
+#: functions.php:205
+msgid "Accent status badge"
+msgstr ""
+
+#: functions.php:213
+msgid "Outlined tag"
+msgstr ""
+
+#: functions.php:221
+msgid "Checkmark specification list"
+msgstr ""
+
+#: functions.php:229
+msgid "Catalog item frame (4:3)"
+msgstr ""
+
+#: functions.php:237
+msgid "Compact catalog table"
+msgstr ""
+
+#: functions.php:254
+msgid "Talab Catalog: Full starter demos"
+msgstr ""
+
+#: functions.php:255
+msgid "Complete editable starter pages for auto parts, custom furniture, and wholesale supplies."
+msgstr ""
+
+#: functions.php:262
+msgid "Talab Catalog: Auto parts sections"
+msgstr ""
+
+#: functions.php:263
+msgid "Search-first hero, part categories, featured parts list, compatibility table, and inquiry guidance."
+msgstr ""
+
+#: functions.php:270
+msgid "Talab Catalog: Custom furniture sections"
+msgstr ""
+
+#: functions.php:271
+msgid "Editorial room hero, room categories, wide gallery, finish swatches, and centimeter sizing guide."
+msgstr ""
+
+#: functions.php:278
+msgid "Talab Catalog: Wholesale supplies sections"
+msgstr ""
+
+#: functions.php:279
+msgid "Supply catalog hero, packaging categories, quick-order table, and carton packing terms."
+msgstr ""
+
+#: functions.php:286
+msgid "Talab Catalog: Shared catalog sections"
+msgstr ""
+
+#: functions.php:287
+msgid "Quotation steps, frequently asked questions, inquiry callout, policies, and live product grids."
+msgstr ""
+
+#: functions.php:295
+msgid "Talab Catalog: Product page layouts"
+msgstr ""
+
+#: functions.php:296
+msgid "Dynamic WooCommerce single-product layouts tailored for auto parts, furniture, and wholesale."
+msgstr ""
+
+#: inc/admin-guide.php:24
+msgid "Talab Catalog theme guide"
+msgstr ""
+
+#: inc/admin-guide.php:79
+msgid "Auto parts catalog (Primary demo)"
+msgstr ""
+
+#: inc/admin-guide.php:80
+msgid "Search-first opening for part names and SKUs, vehicle-system categories, scannable part list with LTR codes, sample compatibility table, and a “Don’t know the part number?” helper."
+msgstr ""
+
+#: inc/admin-guide.php:81
+msgid "Suggested style: Default (Auto navy & orange) · Font: Cairo or IBM Plex Sans Arabic"
+msgstr ""
+
+#: inc/admin-guide.php:83
+msgid "Preview of the Auto Parts starter catalog layout"
+msgstr ""
+
+#: inc/admin-guide.php:86
+msgid "Custom furniture catalog"
+msgstr ""
+
+#: inc/admin-guide.php:87
+msgid "Room-led editorial layout with calm spacing, browse-by-room grid, wide product gallery, readable fabric and wood finish swatches, and centimeter measurement instructions."
+msgstr ""
+
+#: inc/admin-guide.php:88
+msgid "Suggested style: Ivory and olive · Font: Tajawal or Cairo"
+msgstr ""
+
+#: inc/admin-guide.php:90
+msgid "Preview of the Custom Furniture starter catalog layout"
+msgstr ""
+
+#: inc/admin-guide.php:93
+msgid "Wholesale supplies catalog"
+msgstr ""
+
+#: inc/admin-guide.php:94
+msgid "Compact B2B layout for restaurants and cafes: cups, food containers, and packaging bags with a desktop quick-order table showing SKU, capacity, carton unit, pieces per carton, and minimum quantity."
+msgstr ""
+
+#: inc/admin-guide.php:95
+msgid "Suggested style: Petrol and kraft · Font: IBM Plex Sans Arabic or Cairo"
+msgstr ""
+
+#: inc/admin-guide.php:97
+msgid "Preview of the Wholesale Supplies starter catalog layout"
+msgstr ""
+
+#: inc/admin-guide.php:104
+msgid "Talab Catalog quick-start guide"
+msgstr ""
+
+#. translators: %s: Theme version number.
+#: inc/admin-guide.php:109
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: inc/admin-guide.php:116
+msgid "Build an editable Arabic or English product catalog using native WordPress blocks. Colors, local Arabic fonts, headers, footers, and WooCommerce templates are managed directly inside the Site Editor — no page builders required."
+msgstr ""
+
+#: inc/admin-guide.php:119
+msgid "Create a new catalog page"
+msgstr ""
+
+#: inc/admin-guide.php:120
+msgid "Colors and Arabic fonts"
+msgstr ""
+
+#: inc/admin-guide.php:121
+msgid "Open the Site Editor"
+msgstr ""
+
+#: inc/admin-guide.php:122
+msgid "Edit templates"
+msgstr ""
+
+#: inc/admin-guide.php:127
+msgid "Before you publish your catalog:"
+msgstr ""
+
+#: inc/admin-guide.php:128
+msgid "All part numbers, compatibility rows, measurements, carton quantities, and photos in the starter patterns are sample content only. Replace them with your verified records before launching. The theme does not import demo posts or change your homepage settings on activation."
+msgstr ""
+
+#: inc/admin-guide.php:131
+msgid "Three starter demos included"
+msgstr ""
+
+#: inc/admin-guide.php:133
+msgid "Open Pages → Add New Page to pick a starter demo from the modal, or insert it anytime from the Patterns library under “Talab Catalog: Full starter demos”. Inserting a page pattern never changes the rest of your site’s colors automatically."
+msgstr ""
+
+#: inc/admin-guide.php:146
+msgid "Start with a new page"
+msgstr ""
+
+#: inc/admin-guide.php:152
+msgid "Setup in four steps"
+msgstr ""
+
+#: inc/admin-guide.php:155
+msgid "1. Create your page and pick a template"
+msgstr ""
+
+#: inc/admin-guide.php:156
+msgid "Add a new page, choose one of the 3 starter demos, and switch its template in the Page sidebar to “Catalog page (full header and footer)” or “Campaign showcase (minimal header)” for ad landing pages."
+msgstr ""
+
+#: inc/admin-guide.php:160
+msgid "2. Choose colors and a local Arabic font"
+msgstr ""
+
+#: inc/admin-guide.php:161
+msgid "In Site Editor → Styles, pick from 6 color schemes (default + 5 alternatives, including a dark showroom) and 3 locally hosted WOFF2 fonts: Cairo, Tajawal, and IBM Plex Sans Arabic — with zero external font requests."
+msgstr ""
+
+#: inc/admin-guide.php:165
+msgid "3. Connect real WooCommerce products"
+msgstr ""
+
+#: inc/admin-guide.php:169
+msgid "WooCommerce is active. Replace any sample item block with the “Live WooCommerce products grid” pattern and filter it by your category, or open Site Editor → Templates → Single Product to pick an industry-specific product layout."
+msgstr ""
+
+#: inc/admin-guide.php:171
+msgid "The theme works standalone with manual catalog blocks. When you are ready to manage live SKUs, variations, and stock, install WooCommerce from Plugins → Add New. WooCommerce templates stay hidden until WooCommerce is active."
+msgstr ""
+
+#: inc/admin-guide.php:178
+msgid "4. Set your homepage and quote plugin"
+msgstr ""
+
+#: inc/admin-guide.php:181
+msgid "Assign your catalog page under Settings → Reading → Your homepage displays → A static page. To collect multi-item quote lists, filter by Year/Make/Model, or prepare WhatsApp messages, install and configure a compatible plugin of your choice."
+msgstr ""
+
+#: inc/admin-guide.php:185
+msgid "Reading settings"
+msgstr ""
+
+#: inc/admin-guide.php:187
+msgid "Browse plugins"
+msgstr ""
+
+#: inc/admin-guide.php:194
+msgid "Talab Catalog is built by Ahmed Abdelhamed and released free under GPL-2.0-or-later. See readme.txt for full setup notes, compatible WordPress.org plugins, and asset credits."
+msgstr ""
+
+#: inc/admin-guide.php:197
+msgid "Documentation"
+msgstr ""
+
+#: patterns/auto-categories.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: System categories grid"
+msgstr ""
+
+#: patterns/auto-categories.php:6
+msgctxt "Pattern description"
+msgid "Three core automotive part categories (suspension, brakes, and filters) with an editable slot for a Year/Make/Model filter plugin."
+msgstr ""
+
+#: patterns/auto-categories.php:22
+msgid "Browse by part system"
+msgstr ""
+
+#: patterns/auto-categories.php:25
+msgid "Start with the vehicle section, or insert a Year/Make/Model filter plugin block above this grid."
+msgstr ""
+
+#: patterns/auto-categories.php:39
+msgid "Pair of unbranded matte-black front shock absorbers and suspension springs"
+msgstr ""
+
+#: patterns/auto-categories.php:42
+msgid "Suspension & steering"
+msgstr ""
+
+#: patterns/auto-categories.php:45
+msgid "Shock absorbers, control arms, clutch kits, mounts, and front-end components."
+msgstr ""
+
+#: patterns/auto-categories.php:48
+msgid "View suspension parts"
+msgstr ""
+
+#: patterns/auto-categories.php:60
+msgid "Ventilated steel automotive brake rotor next to ceramic brake pads"
+msgstr ""
+
+#: patterns/auto-categories.php:63
+msgid "Brakes & rotors"
+msgstr ""
+
+#: patterns/auto-categories.php:66
+msgid "Front and rear brake pads, ventilated rotors, drums, and brake hardware."
+msgstr ""
+
+#: patterns/auto-categories.php:69
+msgid "View brake parts"
+msgstr ""
+
+#: patterns/auto-categories.php:81
+msgid "Automotive maintenance filter set with air, oil, and cabin filters"
+msgstr ""
+
+#: patterns/auto-categories.php:84
+msgid "Filters & maintenance"
+msgstr ""
+
+#: patterns/auto-categories.php:87
+msgid "Engine air filters, spin-on oil filters, cabin filters, and service kits."
+msgstr ""
+
+#: patterns/auto-categories.php:90
+msgid "View filter parts"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: Sample compatibility table"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:6
+msgctxt "Pattern description"
+msgid "Editable table showing how a merchant lists part codes and verified vehicle fitment. Includes an explicit demo-data disclaimer."
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:14
+msgid "Vehicle compatibility table (example)"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:17
+msgid "Show clear fitment data entered from your verified merchant records. Always confirm exact engine and trim before shipping."
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Part code"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Make"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Model"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Years"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Position / note"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Renault"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Logan"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Manual transmission (sample entry)"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Front left / right (sample entry)"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Nissan"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Sunny N17"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Front axle (sample entry)"
+msgstr ""
+
+#: patterns/auto-compatibility-table.php:21
+msgid "Notice: Rows above are illustrative demo data only and not verified mechanical fitment. Replace with your supplier catalog data."
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: Don’t know the part number?"
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:6
+msgctxt "Pattern description"
+msgid "Helpful path for shoppers who do not have the OEM code yet, listing what details to share and providing a jump to the inquiry section."
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:20
+msgid "Need help finding a code?"
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:23
+#: patterns/hero-auto-parts.php:47
+msgid "Don’t know the part number?"
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:26
+msgid "Send a short message with the basic vehicle details below so the merchant can confirm the right part before quoting."
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:31
+msgid "Vehicle make, model, and model year."
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:34
+msgid "Transmission type or engine size when relevant."
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:37
+msgid "A clear name or photo of the old part (only share extra numbers if you choose to)."
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:49
+msgid "Inquiry channel slot"
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:52
+msgid "Replace this box with a link to your contact page, a form plugin block, or your configured quote plugin."
+msgstr ""
+
+#: patterns/auto-part-inquiry.php:57
+msgid "Go to inquiry options"
+msgstr ""
+
+#: patterns/auto-parts-list.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: Featured sample parts"
+msgstr ""
+
+#: patterns/auto-parts-list.php:6
+msgctxt "Pattern description"
+msgid "Three sample spare-part cards displaying LTR part numbers, manufacturer label, availability tag, and quotation anchor. Replace with the Live WooCommerce products grid when using WooCommerce."
+msgstr ""
+
+#: patterns/auto-parts-list.php:20
+msgid "Sample featured parts"
+msgstr ""
+
+#: patterns/auto-parts-list.php:23
+msgid "Sample entries showing code, manufacturer, and stock status. Replace with your own items or a live WooCommerce grid."
+msgstr ""
+
+#: patterns/auto-parts-list.php:31
+msgid "Open full catalog"
+msgstr ""
+
+#: patterns/auto-parts-list.php:46
+msgid "Complete clutch kit sample item"
+msgstr ""
+
+#: patterns/auto-parts-list.php:54
+#: patterns/auto-parts-list.php:92
+msgid "In stock"
+msgstr ""
+
+#: patterns/auto-parts-list.php:59
+msgid "Complete clutch kit (3 pieces)"
+msgstr ""
+
+#: patterns/auto-parts-list.php:62
+msgid "Manufacturer: Sample Aftermarket · Unit: Set"
+msgstr ""
+
+#: patterns/auto-parts-list.php:65
+#: patterns/auto-parts-list.php:103
+#: patterns/auto-parts-list.php:141
+msgid "Price on request"
+msgstr ""
+
+#: patterns/auto-parts-list.php:70
+#: patterns/auto-parts-list.php:108
+#: patterns/auto-parts-list.php:146
+msgid "Add to quote request"
+msgstr ""
+
+#: patterns/auto-parts-list.php:84
+msgid "Front shock absorber sample item"
+msgstr ""
+
+#: patterns/auto-parts-list.php:97
+msgid "Front gas shock absorber"
+msgstr ""
+
+#: patterns/auto-parts-list.php:100
+msgid "Manufacturer: Sample Aftermarket · Unit: Piece"
+msgstr ""
+
+#: patterns/auto-parts-list.php:122
+msgid "Front ceramic brake pad set sample item"
+msgstr ""
+
+#: patterns/auto-parts-list.php:130
+msgid "Check stock"
+msgstr ""
+
+#: patterns/auto-parts-list.php:135
+msgid "Front ceramic brake pads"
+msgstr ""
+
+#: patterns/auto-parts-list.php:138
+msgid "Manufacturer: Sample OEM-Grade · Unit: Set"
+msgstr ""
+
+#: patterns/catalog-faq.php:3
+msgctxt "Pattern title"
+msgid "Shared: Catalog FAQ accordion"
+msgstr ""
+
+#: patterns/catalog-faq.php:6
+msgctxt "Pattern description"
+msgid "Accessible FAQ accordion using core/details blocks covering pricing on request, availability, compatibility, and custom orders."
+msgstr ""
+
+#: patterns/catalog-faq.php:14
+msgid "Frequently asked questions"
+msgstr ""
+
+#: patterns/catalog-faq.php:18
+msgid "Why are some items marked “Price on request”?"
+msgstr ""
+
+#: patterns/catalog-faq.php:19
+msgid "Prices for spare parts, custom dimensions, and wholesale cartons can change with supplier stock, finishes, and order volume. Sending your list lets the merchant reply with a current price."
+msgstr ""
+
+#: patterns/catalog-faq.php:24
+msgid "Does sending a quote request place a confirmed order?"
+msgstr ""
+
+#: patterns/catalog-faq.php:25
+msgid "No. It prepares a summary of your selected items and quantities for you to review and send. The order is only confirmed after the merchant checks stock and you approve the quote."
+msgstr ""
+
+#: patterns/catalog-faq.php:30
+msgid "Can I include multiple items or two colors of the same design?"
+msgstr ""
+
+#: patterns/catalog-faq.php:31
+msgid "Yes. Add each item or option (such as two different fabric colors or widths) with its own quantity so they stay listed clearly on separate lines."
+msgstr ""
+
+#: patterns/catalog-faq.php:36
+msgid "What if I am not using WhatsApp on this device?"
+msgstr ""
+
+#: patterns/catalog-faq.php:37
+msgid "You can copy the formatted quote summary with one click (when using a compatible quote plugin) or reach out through the merchant’s listed contact page."
+msgstr ""
+
+#: patterns/catalog-inquiry-cta.php:3
+msgctxt "Pattern title"
+msgid "Shared: Catalog inquiry & quote box CTA"
+msgstr ""
+
+#: patterns/catalog-inquiry-cta.php:6
+msgctxt "Pattern description"
+msgid "Closing inquiry banner with an editable slot for a quote list plugin, WhatsApp button, or contact form block."
+msgstr ""
+
+#: patterns/catalog-inquiry-cta.php:18
+msgid "Ready to prepare your quotation request?"
+msgstr ""
+
+#: patterns/catalog-inquiry-cta.php:21
+msgid "Merchants: edit this section in the Block Editor to insert your quote list plugin block, a contact form, or a link to your preferred inquiry channel."
+msgstr ""
+
+#: patterns/catalog-inquiry-cta.php:27
+msgid "Browse all products"
+msgstr ""
+
+#: patterns/catalog-inquiry-cta.php:31
+msgid "Return to top"
+msgstr ""
+
+#: patterns/catalog-policies.php:3
+msgctxt "Pattern title"
+msgid "Shared: Quotation & catalog policies"
+msgstr ""
+
+#: patterns/catalog-policies.php:6
+msgctxt "Pattern description"
+msgid "Editable policy page template covering quote validity, lead time, custom orders, and privacy notice."
+msgstr ""
+
+#: patterns/catalog-policies.php:14
+msgid "Sample policy text — edit before publishing"
+msgstr ""
+
+#: patterns/catalog-policies.php:17
+msgid "Quotation validity"
+msgstr ""
+
+#: patterns/catalog-policies.php:20
+msgid "State how long your quoted prices remain valid (for example, 48 hours or 7 days) and note that availability is rechecked at confirmation."
+msgstr ""
+
+#: patterns/catalog-policies.php:23
+msgid "Lead time & delivery"
+msgstr ""
+
+#: patterns/catalog-policies.php:26
+msgid "Explain typical preparation times for in-stock spare parts, made-to-order furniture, and bulk carton orders, plus delivery coverage."
+msgstr ""
+
+#: patterns/catalog-policies.php:29
+msgid "Privacy & messaging"
+msgstr ""
+
+#: patterns/catalog-policies.php:32
+msgid "Inform visitors that when they choose to open WhatsApp from a quote plugin, their prepared item list is handed to WhatsApp for them to review and send. Explain what optional details you request."
+msgstr ""
+
+#: patterns/furniture-collection.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Wide collection showcase"
+msgstr ""
+
+#: patterns/furniture-collection.php:6
+msgctxt "Pattern description"
+msgid "Two-column wide photo showcase with minimal card text and “Request price by size” actions. Replace with a live WooCommerce grid filtered by your furniture category."
+msgstr ""
+
+#: patterns/furniture-collection.php:16
+msgid "Selected designs"
+msgstr ""
+
+#: patterns/furniture-collection.php:19
+msgid "Wide photography with only the essential dimensions. Add color and width options as registered WooCommerce product attributes."
+msgstr ""
+
+#: patterns/furniture-collection.php:31
+msgid "Tailored beige linen three-seater sofa in living room"
+msgstr ""
+
+#: patterns/furniture-collection.php:36
+msgid "Noor tailored sofa"
+msgstr ""
+
+#: patterns/furniture-collection.php:44
+msgid "Shown at 240 cm width · Beige linen · Natural oak base"
+msgstr ""
+
+#: patterns/furniture-collection.php:49
+#: patterns/furniture-collection.php:81
+#: patterns/hero-custom-furniture.php:27
+msgid "Request price by size"
+msgstr ""
+
+#: patterns/furniture-collection.php:63
+msgid "Tailored deep olive velvet sofa with walnut base"
+msgstr ""
+
+#: patterns/furniture-collection.php:68
+msgid "Wadi velvet sofa"
+msgstr ""
+
+#: patterns/furniture-collection.php:76
+msgid "Shown at 240 cm width · Olive velvet · Smoked walnut legs"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Fabric & finish swatches"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:6
+msgctxt "Pattern description"
+msgid "Readable visual swatches for sample fabrics and wood finishes so shoppers can match names to registered product options."
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:14
+msgid "Sample fabrics & wood finishes"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:17
+msgid "Actual colors can differ slightly by screen. Match these names to your WooCommerce variation attributes so quotes stay accurate."
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:32
+msgid "Beige linen"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:35
+msgid "Matte woven fabric · Breathable"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:54
+msgid "Olive velvet"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:57
+msgid "Soft dense pile · Easy spot care"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:76
+msgid "Natural oak"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:79
+msgid "Clear matte lacquer · Visible grain"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:98
+msgid "Smoked walnut"
+msgstr ""
+
+#: patterns/furniture-materials-guide.php:101
+msgid "Deep warm brown · Satin seal"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Centimeter measurement guide"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:6
+msgctxt "Pattern description"
+msgid "Standard dimensions table in centimeters plus quick measuring tips before sending a custom furniture quote request."
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:18
+msgid "Standard dimensions (cm)"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Piece type"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Width (cm)"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Depth (cm)"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Height (cm)"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:21
+msgid "3-seater sofa"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Dining table (6–8)"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Upholstered bed"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:21
+msgid "Sample dimensions only. Edit to match your workshop standards."
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:34
+msgid "How to measure your space"
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:39
+msgid "Measure wall width and leave 15–20 cm clearance on each side."
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:42
+msgid "Check doorway, hallway, staircase, and elevator dimensions."
+msgstr ""
+
+#: patterns/furniture-measurement-table.php:45
+msgid "Add a short note for non-standard widths if your quote plugin supports custom notes."
+msgstr ""
+
+#: patterns/furniture-rooms.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Browse by room"
+msgstr ""
+
+#: patterns/furniture-rooms.php:6
+msgctxt "Pattern description"
+msgid "Minimal three-column room grid (living room, dining room, bedroom) with generous spacing and wide imagery."
+msgstr ""
+
+#: patterns/furniture-rooms.php:18
+#: patterns/hero-custom-furniture.php:30
+msgid "Browse by room"
+msgstr ""
+
+#: patterns/furniture-rooms.php:28
+msgid "Living room with a custom olive velvet sofa"
+msgstr ""
+
+#: patterns/furniture-rooms.php:31
+msgid "Sofas & living rooms"
+msgstr ""
+
+#: patterns/furniture-rooms.php:34
+msgid "200 to 300 cm widths · Linen & velvet"
+msgstr ""
+
+#: patterns/furniture-rooms.php:46
+msgid "Natural oak dining table and six upholstered chairs in a bright room"
+msgstr ""
+
+#: patterns/furniture-rooms.php:49
+msgid "Dining tables & sets"
+msgstr ""
+
+#: patterns/furniture-rooms.php:52
+msgid "6 to 10 seats · Natural oak & walnut"
+msgstr ""
+
+#: patterns/furniture-rooms.php:64
+msgid "Serene bedroom with upholstered bed frame and oak nightstands"
+msgstr ""
+
+#: patterns/furniture-rooms.php:67
+msgid "Bedrooms & beds"
+msgstr ""
+
+#: patterns/furniture-rooms.php:70
+msgid "160 to 200 cm mattresses · Matching storage"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:3
+msgctxt "Pattern title"
+msgid "Auto parts: Search-first hero"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:6
+msgctxt "Pattern description"
+msgid "Opening banner putting part name and SKU search first, with a quick vehicle-filter slot and a “Don’t know the part number?” path."
+msgstr ""
+
+#: patterns/hero-auto-parts.php:20
+msgid "Auto parts catalog · Quotation by part code"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:24
+msgid "Looking for a spare part? Start with its name or part number"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:28
+msgid "Search by part name or SKU, check specifications and availability, and collect the parts you need for one clear price quote."
+msgstr ""
+
+#: patterns/hero-auto-parts.php:34
+msgid "Search by part name or SKU"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:34
+#: patterns/hero-auto-parts.php:36
+msgid "Example: clutch kit or DEMO-CL01"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:34
+#: patterns/hero-auto-parts.php:36
+msgid "Find part"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:36
+msgid "Search by part name or code"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:44
+msgid "Browse by system"
+msgstr ""
+
+#: patterns/hero-auto-parts.php:57
+msgid "Unbranded automotive clutch kit including pressure plate, disc, and release bearing"
+msgstr ""
+
+#: patterns/hero-custom-furniture.php:3
+msgctxt "Pattern title"
+msgid "Custom furniture: Room-led editorial hero"
+msgstr ""
+
+#: patterns/hero-custom-furniture.php:6
+msgctxt "Pattern description"
+msgid "Calm, spacious opening with interior room photography and a headline focused on made-to-order sizing and quotation."
+msgstr ""
+
+#: patterns/hero-custom-furniture.php:16
+msgid "Made to order · Tailored dimensions & fabrics"
+msgstr ""
+
+#: patterns/hero-custom-furniture.php:19
+msgid "Choose the design you like and request its price in your size"
+msgstr ""
+
+#: patterns/hero-custom-furniture.php:22
+msgid "Explore calm, customizable pieces by room. Pick your registered width, fabric, and finish, then ask for a tailored quotation."
+msgstr ""
+
+#: patterns/hero-custom-furniture.php:38
+msgid "Sunlit modern living room with a bespoke beige linen three-seater sofa on a natural oak base"
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:3
+msgctxt "Pattern title"
+msgid "Wholesale supplies: Compact B2B hero"
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:6
+msgctxt "Pattern description"
+msgid "Fast, practical opening for restaurants and cafes with search, jump links to cups/containers/bags, and a quick-order table shortcut."
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:20
+msgid "Wholesale B2B catalog · Carton-based quotation"
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:23
+msgid "Build your supply list and request wholesale pricing"
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:26
+msgid "Compare item codes, capacities, pieces per carton, and minimum order quantities on one screen, then send your carton list."
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:30
+#: patterns/hero-wholesale-supplies.php:32
+msgid "Search wholesale supplies"
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:30
+#: patterns/hero-wholesale-supplies.php:32
+msgid "Search by SKU, cup size, or container..."
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:30
+#: patterns/hero-wholesale-supplies.php:32
+#: patterns/hidden-search-box.php:13
+#: patterns/hidden-search-box.php:15
+msgid "Search"
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:38
+msgid "Open quick-order table"
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:41
+msgid "Browse categories"
+msgstr ""
+
+#: patterns/hero-wholesale-supplies.php:51
+msgid "Unbranded kraft takeaway food boxes, paper coffee cups with lids, and kraft carrier bags"
+msgstr ""
+
+#: patterns/hidden-404.php:3
+msgctxt "Pattern title"
+msgid "404 page content"
+msgstr ""
+
+#: patterns/hidden-404.php:16
+msgid "We could not find that page or item"
+msgstr ""
+
+#: patterns/hidden-404.php:19
+msgid "The link may have moved, or the item code may have changed. Search the catalog below or go back to the home page."
+msgstr ""
+
+#: patterns/hidden-404.php:25
+msgid "Go to home page"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php:3
+msgctxt "Pattern title"
+msgid "Blog heading"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php:13
+msgid "Latest articles & catalog updates"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php:16
+msgid "Guides, new arrivals, and product notes published on this site."
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:3
+msgctxt "Pattern title"
+msgid "Full catalog footer"
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:37
+msgid "Browse products by code, category, and specifications, then request a clear quotation tailored to your quantities."
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:45
+msgid "Catalog links"
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:47
+msgid "Footer navigation"
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:55
+msgid "Policies"
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:73
+msgid "Quotations & support"
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:76
+msgid "Replace this text in the Site Editor with your working hours, showroom city, and quotation response window."
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:79
+msgid "Saturday – Thursday · 9:00 – 18:00"
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:99
+#: patterns/hidden-footer-minimal.php:19
+msgid "· All rights reserved."
+msgstr ""
+
+#: patterns/hidden-footer-catalog.php:105
+msgid "Built with Talab Catalog"
+msgstr ""
+
+#: patterns/hidden-footer-minimal.php:3
+msgctxt "Pattern title"
+msgid "Minimal footer"
+msgstr ""
+
+#: patterns/hidden-header-campaign.php:3
+msgctxt "Pattern title"
+msgid "Campaign header (minimal)"
+msgstr ""
+
+#: patterns/hidden-header-campaign.php:26
+#: patterns/hidden-wc-empty-catalog.php:21
+msgid "Back to home"
+msgstr ""
+
+#: patterns/hidden-header-catalog.php:3
+msgctxt "Pattern title"
+msgid "Full catalog header"
+msgstr ""
+
+#: patterns/hidden-header-catalog.php:31
+msgid "Browse catalog"
+msgstr ""
+
+#: patterns/hidden-no-results.php:3
+msgctxt "Pattern title"
+msgid "No results found"
+msgstr ""
+
+#: patterns/hidden-no-results.php:15
+msgid "No matching items found"
+msgstr ""
+
+#: patterns/hidden-no-results.php:18
+msgid "Try a shorter keyword, double-check the part number or SKU, or browse the main catalog."
+msgstr ""
+
+#: patterns/hidden-no-results.php:24
+msgid "View all products"
+msgstr ""
+
+#: patterns/hidden-no-results.php:28
+msgid "Return to home"
+msgstr ""
+
+#: patterns/hidden-search-box.php:3
+msgctxt "Pattern title"
+msgid "Catalog search box"
+msgstr ""
+
+#: patterns/hidden-search-box.php:13
+msgid "Search catalog"
+msgstr ""
+
+#: patterns/hidden-search-box.php:13
+msgid "Search by item name or SKU..."
+msgstr ""
+
+#: patterns/hidden-search-box.php:15
+msgid "Search site"
+msgstr ""
+
+#: patterns/hidden-search-box.php:15
+msgid "Search by keyword or part number..."
+msgstr ""
+
+#: patterns/hidden-wc-empty-catalog.php:3
+msgctxt "Pattern title"
+msgid "Empty WooCommerce catalog state"
+msgstr ""
+
+#: patterns/hidden-wc-empty-catalog.php:13
+msgid "No products published in this section yet"
+msgstr ""
+
+#: patterns/hidden-wc-empty-catalog.php:16
+msgid "Add products and assign them to categories in WooCommerce, or check another category in the catalog."
+msgstr ""
+
+#: patterns/page-auto-parts.php:3
+msgctxt "Pattern title"
+msgid "Full demo: Auto parts catalog"
+msgstr ""
+
+#: patterns/page-auto-parts.php:9
+msgctxt "Pattern description"
+msgid "Search-first auto parts starter catalog: hero with name and SKU search, vehicle-system categories, scannable sample parts list with LTR codes, compatibility table, part-number helper, quote steps, FAQ, and inquiry CTA."
+msgstr ""
+
+#: patterns/page-custom-furniture.php:3
+msgctxt "Pattern title"
+msgid "Full demo: Custom furniture catalog"
+msgstr ""
+
+#: patterns/page-custom-furniture.php:9
+msgctxt "Pattern description"
+msgid "Editorial custom furniture starter catalog: room-led hero, browse by room, wide sofa and dining gallery, readable fabric and wood swatches, centimeter measurement guide, quote steps, FAQ, and inquiry CTA."
+msgstr ""
+
+#: patterns/page-wholesale-supplies.php:3
+msgctxt "Pattern title"
+msgid "Full demo: Wholesale supplies catalog"
+msgstr ""
+
+#: patterns/page-wholesale-supplies.php:9
+msgctxt "Pattern description"
+msgid "B2B wholesale supplies starter catalog for restaurants and cafes: compact hero with search, cups/containers/bags categories, desktop quick-order table with carton units and MOQ, packing terms, quote steps, and inquiry CTA."
+msgstr ""
+
+#: patterns/product-detail-auto.php:3
+msgctxt "Pattern title"
+msgid "Product layout: Auto parts"
+msgstr ""
+
+#: patterns/product-detail-auto.php:7
+msgctxt "Pattern description"
+msgid "Dynamic WooCommerce single-product layout tailored for auto parts, highlighting LTR SKU, stock status, specs, and compatibility guidance."
+msgstr ""
+
+#: patterns/product-detail-auto.php:30
+msgid "Spare part · Verify fitment before ordering"
+msgstr ""
+
+#: patterns/product-detail-furniture.php:3
+msgctxt "Pattern title"
+msgid "Product layout: Custom furniture"
+msgstr ""
+
+#: patterns/product-detail-furniture.php:7
+msgctxt "Pattern description"
+msgid "Dynamic WooCommerce single-product layout tailored for custom furniture with a wide gallery, registered variation selectors, and centimeter measurement guide."
+msgstr ""
+
+#: patterns/product-detail-furniture.php:30
+msgid "Made to order · Select size & fabric"
+msgstr ""
+
+#: patterns/product-detail-wholesale.php:3
+msgctxt "Pattern title"
+msgid "Product layout: Wholesale supplies"
+msgstr ""
+
+#: patterns/product-detail-wholesale.php:7
+msgctxt "Pattern description"
+msgid "Dynamic WooCommerce single-product layout tailored for wholesale packaging items with SKU prominence, packing details, and ordering notes."
+msgstr ""
+
+#: patterns/product-detail-wholesale.php:30
+msgid "Wholesale supply · Ordered by carton"
+msgstr ""
+
+#: patterns/quote-steps.php:3
+msgctxt "Pattern title"
+msgid "Shared: How quotation works (3 steps)"
+msgstr ""
+
+#: patterns/quote-steps.php:6
+msgctxt "Pattern description"
+msgid "Simple three-step overview explaining how visitors browse, pick quantities/options, and send a quotation request."
+msgstr ""
+
+#: patterns/quote-steps.php:14
+msgid "How requesting a quote works"
+msgstr ""
+
+#: patterns/quote-steps.php:17
+msgid "Three quick steps — no account creation required."
+msgstr ""
+
+#: patterns/quote-steps.php:30
+msgid "1. Find your items"
+msgstr ""
+
+#: patterns/quote-steps.php:33
+msgid "Search by name or SKU, or browse categories to check codes, specs, and availability."
+msgstr ""
+
+#: patterns/quote-steps.php:48
+msgid "2. Choose options & quantities"
+msgstr ""
+
+#: patterns/quote-steps.php:51
+msgid "Add multiple items with their exact size, color, unit, and quantity in one combined list."
+msgstr ""
+
+#: patterns/quote-steps.php:66
+msgid "3. Review & send"
+msgstr ""
+
+#: patterns/quote-steps.php:69
+msgid "Review the prepared summary, then open WhatsApp or copy the text to send it yourself (requires a quote plugin)."
+msgstr ""
+
+#: patterns/wc-products-grid.php:3
+msgctxt "Pattern title"
+msgid "Live WooCommerce products grid"
+msgstr ""
+
+#: patterns/wc-products-grid.php:6
+msgctxt "Pattern description"
+msgid "Dynamic WooCommerce Product Collection grid with SKU, stock status, price, button, and empty state. Filter it by your chosen category in the block sidebar."
+msgstr ""
+
+#: patterns/wc-products-grid.php:14
+msgid "Catalog items"
+msgstr ""
+
+#: patterns/wholesale-categories.php:3
+msgctxt "Pattern title"
+msgid "Wholesale supplies: Packaging categories"
+msgstr ""
+
+#: patterns/wholesale-categories.php:6
+msgctxt "Pattern description"
+msgid "Three packaging supply categories: cups, food containers, and packaging bags."
+msgstr ""
+
+#: patterns/wholesale-categories.php:18
+msgid "Supply departments"
+msgstr ""
+
+#: patterns/wholesale-categories.php:28
+msgid "Stacks of blank white and kraft double-wall paper coffee cups with snap lids"
+msgstr ""
+
+#: patterns/wholesale-categories.php:31
+msgid "Cups & lids"
+msgstr ""
+
+#: patterns/wholesale-categories.php:34
+msgid "Hot double-wall and cold cups · Ordered by carton."
+msgstr ""
+
+#: patterns/wholesale-categories.php:37
+msgid "Browse cups"
+msgstr ""
+
+#: patterns/wholesale-categories.php:49
+msgid "Blank kraft takeaway food boxes and salad bowls with clear lids"
+msgstr ""
+
+#: patterns/wholesale-categories.php:52
+msgid "Food containers"
+msgstr ""
+
+#: patterns/wholesale-categories.php:55
+msgid "Kraft meal boxes, clamshells, and bowls · Ordered by carton."
+msgstr ""
+
+#: patterns/wholesale-categories.php:58
+msgid "Browse food containers"
+msgstr ""
+
+#: patterns/wholesale-categories.php:70
+msgid "Blank kraft and white paper carrier bags with twisted handles"
+msgstr ""
+
+#: patterns/wholesale-categories.php:73
+msgid "Packaging bags"
+msgstr ""
+
+#: patterns/wholesale-categories.php:76
+msgid "Twisted-handle kraft and takeaway bags · Ordered by carton."
+msgstr ""
+
+#: patterns/wholesale-categories.php:79
+msgid "Browse packaging bags"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:3
+msgctxt "Pattern title"
+msgid "Wholesale supplies: Quick-order sample table"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:6
+msgctxt "Pattern description"
+msgid "Scannable desktop table showing SKU, capacity, order unit (carton), pieces per carton, and minimum quantity. Scrolls cleanly on small screens; replace with a live quick-order plugin block for interactive quantities."
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:18
+msgid "Quick-order sample sheet"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:21
+msgid "Quantities are quoted per carton. The column “Pieces / carton” is informational and kept separate from your requested carton count."
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:28
+msgid "Request wholesale price"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "SKU"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Item"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Capacity / size"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Order unit"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Pieces / carton"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Min. order"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Double-wall paper coffee cup"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Carton"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "1 carton"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Kraft takeaway meal box"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Kraft carrier bag (twisted handle)"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "2 cartons"
+msgstr ""
+
+#: patterns/wholesale-quick-order-table.php:36
+msgid "Sample sheet only. Replace with your own SKUs or an interactive quick-order plugin block when collecting live carton quantities."
+msgstr ""
+
+#: patterns/wholesale-supply-terms.php:3
+msgctxt "Pattern title"
+msgid "Wholesale supplies: Packing & ordering notes"
+msgstr ""
+
+#: patterns/wholesale-supply-terms.php:6
+msgctxt "Pattern description"
+msgid "Clear operational notes for B2B buyers covering order units, carton count vs piece count, and quotation validity."
+msgstr ""
+
+#: patterns/wholesale-supply-terms.php:23
+msgid "Clear carton units"
+msgstr ""
+
+#: patterns/wholesale-supply-terms.php:26
+msgid "Every row states the ordering unit (carton) separately from how many pieces are packed inside, reducing mix-ups during ordering."
+msgstr ""
+
+#: patterns/wholesale-supply-terms.php:41
+msgid "Minimum quantities"
+msgstr ""
+
+#: patterns/wholesale-supply-terms.php:44
+msgid "Edit the minimum order quantity per SKU in your table or quote plugin. Only display volume pricing if you have configured it."
+msgstr ""
+
+#: patterns/wholesale-supply-terms.php:59
+msgid "Written confirmation"
+msgstr ""
+
+#: patterns/wholesale-supply-terms.php:62
+msgid "Sending a quote request starts a conversation and does not place a binding purchase order until confirmed by your supplier."
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Base background"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Card surface"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Main text"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Secondary text"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Borders and dividers"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Primary color (brand)"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Primary color on hover"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Secondary highlight"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Soft accent tint"
+msgstr ""
+
+#: theme.json
+#: styles/01-furniture-olive.json
+#: styles/02-wholesale-petrol.json
+#: styles/03-workshop-dark.json
+#: styles/04-industrial-slate.json
+#: styles/05-warm-terracotta.json
+msgctxt "Color name"
+msgid "Alert and unavailable"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft card shadow"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Elevated panel shadow"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Spacious"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Full section"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Cairo"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Tajawal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "IBM Plex Sans Arabic"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Regular"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Main heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Full catalog header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Campaign header (minimal)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Full catalog footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Minimal footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Catalog page (full header and footer)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Campaign showcase (minimal header)"
+msgstr ""
+
+#: styles/01-furniture-olive.json
+msgctxt "Style variation name"
+msgid "Ivory and olive (custom furniture)"
+msgstr ""
+
+#: styles/02-wholesale-petrol.json
+msgctxt "Style variation name"
+msgid "Petrol and kraft (wholesale supplies)"
+msgstr ""
+
+#: styles/03-workshop-dark.json
+msgctxt "Style variation name"
+msgid "Dark showroom (dark mode)"
+msgstr ""
+
+#: styles/04-industrial-slate.json
+msgctxt "Style variation name"
+msgid "Industrial slate (equipment and tools)"
+msgstr ""
+
+#: styles/05-warm-terracotta.json
+msgctxt "Style variation name"
+msgid "Warm terracotta (decor and kitchens)"
+msgstr ""
+
+#: styles/blocks/section-accent.json
+msgctxt "Style variation name"
+msgid "Soft accent band"
+msgstr ""
+
+#: styles/blocks/section-dark.json
+msgctxt "Style variation name"
+msgid "High-contrast panel"
+msgstr ""
+
+#: styles/blocks/section-highlight.json
+msgctxt "Style variation name"
+msgid "Highlighted callout box"
+msgstr ""
+
+#: styles/blocks/section-surface.json
+msgctxt "Style variation name"
+msgid "Soft surface"
+msgstr ""
+
+#: styles/typography/cairo.json
+msgctxt "Style variation name"
+msgid "Cairo (default)"
+msgstr ""
+
+#: styles/typography/ibm-plex-arabic.json
+msgctxt "Style variation name"
+msgid "IBM Plex Sans Arabic (technical, for parts and wholesale)"
+msgstr ""
+
+#: styles/typography/tajawal.json
+msgctxt "Style variation name"
+msgid "Tajawal (calm, for furniture and showrooms)"
+msgstr ""

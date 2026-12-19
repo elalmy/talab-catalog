@@ -1,0 +1,12 @@
+/node_modules/
+/vendor/
+/reference/
+/dist/
+.phpunit.result.cache
+*.zip
+*.log
+.env
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,39 @@
+/* Talab Catalog — Per-block CSS: core/button */
+.wp-block-button__link {
+	min-height: 46px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.16s ease;
+}
+
+.wp-block-button__link:hover {
+	transform: translateY(-1px);
+}
+
+.wp-block-button.is-style-accent-cta .wp-block-button__link {
+	background-color: var(--wp--preset--color--secondary);
+	color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--secondary);
+	font-weight: 800;
+}
+
+.wp-block-button.is-style-accent-cta .wp-block-button__link:hover {
+	filter: brightness(0.92);
+}
+
+.wp-block-button.is-style-outline .wp-block-button__link {
+	border-width: 1.5px;
+	border-color: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wp-block-button__link {
+		transition: none;
+	}
+
+	.wp-block-button__link:hover {
+		transform: none;
+	}
+}

@@ -1,0 +1,394 @@
+/*
+Theme Name: Talab Catalog
+Theme URI: https://ahmed-abdelhamed.com/talab-catalog/
+Author: Ahmed Abdelhamed
+Author URI: https://ahmed-abdelhamed.com/
+Description: Talab Catalog is a lightweight WordPress block theme for product catalogs and businesses that sell by quotation. It includes three editable starter pages for auto parts, made-to-order furniture and wholesale supplies. Designed for Arabic and English, it supports right-to-left layouts, locally hosted fonts and WooCommerce. Collecting quote requests and preparing WhatsApp messages requires a compatible plugin.
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: talab-catalog
+Tags: e-commerce, full-site-editing, rtl-language-support, block-patterns, block-styles, style-variations, custom-colors, custom-logo, editor-style, featured-images, full-width-template, wide-blocks, translation-ready
+*/
+
+/* Base reset & accessibility polish */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: 96px;
+}
+
+html:has(body.admin-bar) {
+	scroll-padding-top: 128px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+}
+
+body {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: optimizeLegibility;
+	overflow-x: clip;
+}
+
+/* Clear keyboard focus ring (WCAG AA accessibility) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+.wp-block-button__link:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primary);
+	outline-offset: 3px;
+}
+
+/* Screen-reader accessibility helper */
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute;
+	width: 1px;
+	word-wrap: normal;
+}
+
+.skip-link.screen-reader-text:focus {
+	clip: auto;
+	clip-path: none;
+	height: auto;
+	width: auto;
+	inset-inline-start: 16px;
+	top: 16px;
+	background: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+	border-radius: 8px;
+	padding: 12px 18px;
+	font-weight: 700;
+	z-index: 100000;
+	text-decoration: none;
+}
+
+/* Sticky catalog header */
+.tc-header-sticky {
+	position: sticky;
+	top: 0;
+	z-index: 900;
+	background-color: color-mix(in srgb, var(--wp--preset--color--base) 94%, transparent);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+}
+
+body.admin-bar .tc-header-sticky {
+	top: 32px;
+}
+
+@media (max-width: 782px) {
+	body.admin-bar .tc-header-sticky {
+		top: 46px;
+	}
+}
+
+@media (max-width: 600px) {
+	body.admin-bar .tc-header-sticky {
+		top: 0;
+	}
+}
+
+/* Logical quote border */
+blockquote.wp-block-quote {
+	border-inline-start: 4px solid var(--wp--preset--color--secondary);
+	padding-block: 0.75rem;
+	padding-inline-start: 1.25rem;
+	padding-inline-end: 1rem;
+}
+
+/* Bidirectional safety for part numbers, SKUs, and model codes inside RTL text */
+.tc-code,
+.tc-sku,
+p.is-style-sku-code,
+.wp-block-paragraph.is-style-sku-code,
+code.tc-sku,
+bdi {
+	unicode-bidi: isolate;
+}
+
+.tc-code,
+.tc-sku,
+p.is-style-sku-code,
+.wp-block-paragraph.is-style-sku-code {
+	direction: ltr;
+	unicode-bidi: isolate;
+	display: inline-flex;
+	align-items: center;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+	font-size: 0.82rem;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	color: var(--wp--preset--color--contrast);
+	background-color: var(--wp--preset--color--surface);
+	border: 1px solid var(--wp--preset--color--outline);
+	border-radius: 6px;
+	padding: 0.18rem 0.55rem;
+	line-height: 1.45;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+/* Status & section badges */
+p.is-style-badge-soft,
+.wp-block-paragraph.is-style-badge-soft {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--primary-dark);
+	font-weight: 700;
+	font-size: 0.84rem;
+	padding: 0.3rem 0.85rem;
+	border-radius: 999px;
+	line-height: 1.45;
+	width: fit-content;
+}
+
+p.is-style-badge-status,
+.wp-block-paragraph.is-style-badge-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background-color: var(--wp--preset--color--secondary);
+	color: var(--wp--preset--color--base);
+	font-weight: 700;
+	font-size: 0.82rem;
+	padding: 0.25rem 0.78rem;
+	border-radius: 999px;
+	line-height: 1.45;
+	width: fit-content;
+}
+
+p.is-style-badge-outline,
+.wp-block-paragraph.is-style-badge-outline {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+	border: 1px solid var(--wp--preset--color--outline);
+	font-weight: 600;
+	font-size: 0.82rem;
+	padding: 0.24rem 0.75rem;
+	border-radius: 999px;
+	line-height: 1.45;
+	width: fit-content;
+}
+
+p.is-style-badge-soft.has-text-align-center,
+p.is-style-badge-status.has-text-align-center,
+p.is-style-badge-outline.has-text-align-center,
+.wp-block-paragraph.is-style-badge-soft.has-text-align-center,
+.wp-block-paragraph.is-style-badge-status.has-text-align-center,
+.wp-block-paragraph.is-style-badge-outline.has-text-align-center {
+	display: flex;
+	margin-inline: auto;
+}
+
+/* Catalog card & utility layouts */
+.wp-block-columns > .wp-block-column > .wp-block-group.is-style-catalog-card {
+	height: 100%;
+}
+
+.wp-block-columns > .wp-block-column > .wp-block-group.is-style-catalog-card:not(.is-layout-flex) {
+	display: flex;
+	flex-direction: column;
+}
+
+.wp-block-columns > .wp-block-column > .wp-block-group.is-style-catalog-card:not(.is-layout-flex) > :last-child {
+	margin-block-start: auto;
+}
+
+.wp-block-group.is-style-catalog-card {
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--outline);
+	border-radius: 14px;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.wp-block-group.is-style-catalog-card:hover {
+	border-color: var(--wp--preset--color--primary);
+	box-shadow: var(--wp--preset--shadow--card);
+	transform: translateY(-2px);
+}
+
+.wp-block-group.is-style-editorial-card {
+	background-color: transparent;
+	border: 0;
+	border-radius: 0;
+	transition: transform 0.25s ease;
+}
+
+.wp-block-group.is-style-editorial-card:hover {
+	transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wp-block-group.is-style-catalog-card,
+	.wp-block-group.is-style-editorial-card {
+		transition: none;
+	}
+
+	.wp-block-group.is-style-catalog-card:hover,
+	.wp-block-group.is-style-editorial-card:hover {
+		transform: none;
+	}
+}
+
+/* Material swatch chip (custom furniture demo) */
+.tc-swatch {
+	width: 52px;
+	height: 52px;
+	border-radius: 12px;
+	border: 1px solid var(--wp--preset--color--outline);
+	flex-shrink: 0;
+}
+
+.tc-swatch--linen-beige { background-color: #D8CBB8; }
+.tc-swatch--olive-velvet { background-color: #465740; }
+.tc-swatch--warm-oak { background-color: #B68A5A; }
+.tc-swatch--smoked-walnut { background-color: #5C4030; }
+
+/* Theme-adaptive CSS-masked catalog icons (hand-authored SVG paths, GPL-2.0-or-later) */
+.wp-block-group.tc-icon-badge,
+.tc-icon-badge {
+	width: 44px;
+	height: 44px;
+	flex-shrink: 0;
+	border-radius: 10px;
+	background-color: var(--wp--preset--color--accent);
+	border: 1px solid var(--wp--preset--color--outline);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	margin: 0;
+}
+
+.tc-icon-badge::before {
+	content: "";
+	display: block;
+	width: 22px;
+	height: 22px;
+	background-color: var(--wp--preset--color--primary-dark);
+	-webkit-mask-repeat: no-repeat;
+	mask-repeat: no-repeat;
+	-webkit-mask-position: center;
+	mask-position: center;
+	-webkit-mask-size: contain;
+	mask-size: contain;
+}
+
+.tc-icon-search::before {
+	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.8-3.8'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.8-3.8'/%3E%3C/svg%3E");
+}
+
+.tc-icon-list::before {
+	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='3' width='16' height='18' rx='2.5'/%3E%3Cpath d='M8 8h8M8 12h8M8 16h5'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='3' width='16' height='18' rx='2.5'/%3E%3Cpath d='M8 8h8M8 12h8M8 16h5'/%3E%3C/svg%3E");
+}
+
+.tc-icon-send::before {
+	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z'/%3E%3Cpath d='M8.5 11.5h7M12 8l3.5 3.5L12 15'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z'/%3E%3Cpath d='M8.5 11.5h7M12 8l3.5 3.5L12 15'/%3E%3C/svg%3E");
+}
+
+.tc-icon-box::before {
+	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.5 3.5 7v10L12 21.5l8.5-4.5V7L12 2.5Z'/%3E%3Cpath d='M3.5 7 12 11.5 20.5 7M12 11.5v10'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.5 3.5 7v10L12 21.5l8.5-4.5V7L12 2.5Z'/%3E%3Cpath d='M3.5 7 12 11.5 20.5 7M12 11.5v10'/%3E%3C/svg%3E");
+}
+
+.tc-icon-ruler::before {
+	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19.8 4.2a1.5 1.5 0 0 1 0 2.1L6.3 19.8a1.5 1.5 0 0 1-2.1 0l-1.5-1.5a1.5 1.5 0 0 1 0-2.1L16.2 2.7a1.5 1.5 0 0 1 2.1 0Z'/%3E%3Cpath d='m13 6 2 2M10 9l1.5 1.5M7 12l2 2'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19.8 4.2a1.5 1.5 0 0 1 0 2.1L6.3 19.8a1.5 1.5 0 0 1-2.1 0l-1.5-1.5a1.5 1.5 0 0 1 0-2.1L16.2 2.7a1.5 1.5 0 0 1 2.1 0Z'/%3E%3Cpath d='m13 6 2 2M10 9l1.5 1.5M7 12l2 2'/%3E%3C/svg%3E");
+}
+
+.tc-icon-shield::before {
+	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.5 4 6v5.8c0 5 3.4 9.3 8 10.2 4.6-.9 8-5.2 8-10.2V6l-8-3.5Z'/%3E%3Cpath d='m9 12.2 2 2 4-4.2'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.5 4 6v5.8c0 5 3.4 9.3 8 10.2 4.6-.9 8-5.2 8-10.2V6l-8-3.5Z'/%3E%3Cpath d='m9 12.2 2 2 4-4.2'/%3E%3C/svg%3E");
+}
+
+/* Furniture hero room crop so seating stays above the desktop fold */
+.tc-hero-room img {
+	width: 100%;
+	max-height: 460px;
+	object-fit: cover;
+	object-position: center 78%;
+}
+
+/* Editable plugin/quote integration slot hint */
+.tc-plugin-slot {
+	border: 1.5px dashed var(--wp--preset--color--outline);
+	border-radius: 14px;
+	background-color: var(--wp--preset--color--base);
+}
+
+/* Dark-surface contrast helpers for auto hero & closing CTA */
+.has-contrast-background-color .wp-block-paragraph.has-muted-color {
+	color: color-mix(in srgb, var(--wp--preset--color--base) 78%, transparent) !important;
+}
+
+.has-primary-background-color .is-style-badge-soft,
+.has-contrast-background-color .is-style-badge-soft {
+	background-color: color-mix(in srgb, var(--wp--preset--color--base) 14%, transparent);
+	color: var(--wp--preset--color--base);
+}
+
+.has-primary-background-color a:focus-visible,
+.has-primary-background-color button:focus-visible,
+.has-contrast-background-color a:focus-visible,
+.has-contrast-background-color button:focus-visible {
+	outline-color: var(--wp--preset--color--base);
+}
+
+/* Prevent horizontal overflow on small screens */
+.wp-site-blocks {
+	overflow-x: clip;
+}
+
+.wp-block-navigation .wp-block-navigation-item__content {
+	min-height: 40px;
+	display: inline-flex;
+	align-items: center;
+}
+
+/* Print layout for catalog sheets & policies */
+@media print {
+	.tc-header-sticky,
+	.wp-block-navigation,
+	.wp-block-search,
+	.tcq-mobile-bar,
+	.tcq-drawer {
+		display: none !important;
+	}
+
+	body {
+		background: #ffffff !important;
+		color: #000000 !important;
+	}
+}

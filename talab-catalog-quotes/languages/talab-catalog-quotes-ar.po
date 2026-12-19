@@ -1,0 +1,566 @@
+# Copyright (C) 2026 Ahmed Abdelhamed
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"Last-Translator: Ahmed Abdelhamed <https://ahmed-abdelhamed.com/>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-19T05:00:00+00:00\n"
+"POT-Creation-Date: 2026-12-19T04:40:16+00:00\n"
+"Project-Id-Version: Talab Catalog Quotes 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/talab-catalog-quotes\n"
+"X-Domain: talab-catalog-quotes\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: talab-catalog-quotes.php:3
+#: includes/class-tcq-settings.php:22
+msgid "Talab Catalog Quotes"
+msgstr "طلبات تسعير — طلب كتالوج"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: talab-catalog-quotes.php:4
+#: talab-catalog-quotes.php:10
+msgid "https://ahmed-abdelhamed.com/"
+msgstr "https://ahmed-abdelhamed.com/"
+
+#. Description of the plugin
+#: talab-catalog-quotes.php:5
+msgid "Lightweight, optional multi-item quote list, wholesale quick-order table, Year/Make/Model vehicle filter, and WhatsApp quotation message builder for WooCommerce catalogs."
+msgstr "إضافة خفيفة واختيارية لقائمة طلبات التسعير متعددة الأصناف، وجدول الطلب السريع للجملة، وفلتر الماركة والموديل والسنة للسيارات، وتجهيز رسالة واتساب لكتالوجات ووكومرس."
+
+#. Author of the plugin
+#: talab-catalog-quotes.php:9
+msgid "Ahmed Abdelhamed"
+msgstr "أحمد عبد الحميد"
+
+#: includes/class-tcq-ajax.php:28
+msgid "Invalid quote list payload."
+msgstr "بيانات قائمة التسعير غير صالحة."
+
+#: includes/class-tcq-ajax.php:49
+msgid "An item previously in your list is no longer available and was flagged for removal."
+msgstr "أحد الأصناف في قائمتك لم يعد متاحًا وتمت إزالته عند المراجعة."
+
+#: includes/class-tcq-ajax.php:53
+msgid "No longer available"
+msgstr "لم يعد متاحًا"
+
+#. translators: %s: Product name.
+#: includes/class-tcq-ajax.php:67
+#, php-format
+msgid "Selected option for “%s” is no longer available."
+msgstr "الاختيار المحدد للصنف «%s» لم يعد متاحًا."
+
+#: includes/class-tcq-ajax.php:73
+msgid "Option no longer available"
+msgstr "الاختيار غير متاح"
+
+#: includes/class-tcq-ajax.php:105
+msgid "Please choose all required options first."
+msgstr "يرجى تحديد جميع الخيارات المطلوبة أولًا."
+
+#. translators: %s: Product name.
+#: includes/class-tcq-ajax.php:119
+#, php-format
+msgid "“%s” is currently out of stock."
+msgstr "الصنف «%s» غير متوفر حاليًا في المخزون."
+
+#: includes/class-tcq-frontend.php:93
+#: includes/class-tcq-shortcodes.php:57
+msgid "Select model"
+msgstr "اختر الموديل"
+
+#: includes/class-tcq-frontend.php:94
+#: includes/class-tcq-shortcodes.php:67
+msgid "Select year"
+msgstr "اختر السنة"
+
+#: includes/class-tcq-frontend.php:95
+msgid "Please select all required product options before adding to your quote list."
+msgstr "يرجى اختيار جميع مواصفات المنتج المطلوبة قبل إضافته لقائمة التسعير."
+
+#: includes/class-tcq-frontend.php:96
+msgid "This item is currently out of stock and cannot be added."
+msgstr "هذا الصنف غير متوفر حاليًا ولا يمكن إضافته."
+
+#: includes/class-tcq-frontend.php:97
+msgid "Added to your quote list."
+msgstr "تمت الإضافة إلى قائمة التسعير."
+
+#: includes/class-tcq-frontend.php:98
+msgid "Removed from your quote list."
+msgstr "تمت الإزالة من قائمة التسعير."
+
+#: includes/class-tcq-frontend.php:99
+msgid "Your quote list is empty. Add items from the catalog to build one message."
+msgstr "قائمة التسعير فارغة. أضف أصنافًا من الكتالوج لتجهيز رسالة واحدة."
+
+#: includes/class-tcq-frontend.php:100
+msgid "Vehicle:"
+msgstr "السيارة:"
+
+#: includes/class-tcq-frontend.php:101
+msgid "Note:"
+msgstr "ملاحظة:"
+
+#: includes/class-tcq-frontend.php:102
+msgid "{pcs} pcs / {unit}"
+msgstr "{pcs} قطعة / {unit}"
+
+#: includes/class-tcq-frontend.php:103
+msgid "unit"
+msgstr "قطعة"
+
+#: includes/class-tcq-frontend.php:104
+msgid "Message copied to clipboard."
+msgstr "تم نسخ نص الرسالة."
+
+#: includes/class-tcq-frontend.php:105
+msgid "Please select and copy the message text above manually."
+msgstr "يرجى تحديد نص الرسالة أعلاه ونسخه يدويًا."
+
+#: includes/class-tcq-frontend.php:106
+msgid "Clear all items from your quote list?"
+msgstr "هل تريد تفريغ جميع الأصناف من قائمة التسعير؟"
+
+#: includes/class-tcq-frontend.php:107
+msgid "This list is long for a single WhatsApp link. No items were removed — please use “Copy message” and paste it directly into WhatsApp."
+msgstr "هذه القائمة طويلة على رابط واتساب واحد. لم يتم حذف أي صنف — يرجى استخدام زر «نسخ الرسالة» ولصقها مباشرة في واتساب."
+
+#: includes/class-tcq-frontend.php:108
+#: includes/class-tcq-frontend.php:297
+#: includes/class-tcq-shortcodes.php:157
+#: includes/class-tcq-shortcodes.php:280
+#: includes/class-tcq-shortcodes.php:326
+msgid "Out of stock"
+msgstr "غير متوفر"
+
+#: includes/class-tcq-frontend.php:109
+msgid "Remove item"
+msgstr "حذف"
+
+#: includes/class-tcq-frontend.php:110
+msgid "Decrease quantity"
+msgstr "تقليل الكمية"
+
+#: includes/class-tcq-frontend.php:111
+msgid "Increase quantity"
+msgstr "زيادة الكمية"
+
+#: includes/class-tcq-frontend.php:112
+msgid "Min:"
+msgstr "الحد الأدنى:"
+
+#: includes/class-tcq-frontend.php:113
+msgid "Checking latest stock and options..."
+msgstr "جارٍ مراجعة أحدث حالة للتوافر والخيارات..."
+
+#: includes/class-tcq-frontend.php:114
+#: includes/class-tcq-frontend.php:312
+#: includes/class-tcq-frontend.php:319
+#: includes/class-tcq-shortcodes.php:341
+msgid "Quote list"
+msgstr "قائمة التسعير"
+
+#: includes/class-tcq-frontend.php:132
+#: talab-catalog-quotes.php:55
+msgid "Price on request"
+msgstr "السعر عند الطلب"
+
+#: includes/class-tcq-frontend.php:166
+msgid "Manufacturer"
+msgstr "الشركة المصنّعة"
+
+#: includes/class-tcq-frontend.php:169
+#: includes/class-tcq-shortcodes.php:135
+#: includes/class-tcq-shortcodes.php:160
+msgid "Capacity / size"
+msgstr "السعة / المقاس"
+
+#: includes/class-tcq-frontend.php:172
+#: includes/class-tcq-product-meta.php:46
+#: includes/class-tcq-shortcodes.php:136
+#: includes/class-tcq-shortcodes.php:161
+msgid "Order unit"
+msgstr "وحدة الطلب"
+
+#: includes/class-tcq-frontend.php:175
+msgid "Pieces per unit"
+msgstr "عدد القطع بالوحدة"
+
+#: includes/class-tcq-frontend.php:178
+msgid "Minimum order"
+msgstr "الحد الأدنى للطلب"
+
+#: includes/class-tcq-frontend.php:251
+msgid "Choose an option"
+msgstr "اختر خيارًا"
+
+#: includes/class-tcq-frontend.php:270
+#: includes/class-tcq-shortcodes.php:139
+#: includes/class-tcq-shortcodes.php:164
+msgid "Quantity"
+msgstr "الكمية"
+
+#: includes/class-tcq-frontend.php:276
+msgid "Optional note (custom size, trim, etc.)"
+msgstr "ملاحظة اختيارية (مقاس خاص، فئة السيارة، إلخ)"
+
+#: includes/class-tcq-frontend.php:277
+msgid "Example: 235 cm custom width"
+msgstr "مثال: عرض خاص 235 سم"
+
+#: includes/class-tcq-frontend.php:311
+msgid "Open quote list"
+msgstr "فتح قائمة التسعير"
+
+#: includes/class-tcq-frontend.php:323
+msgid "Review & send"
+msgstr "مراجعة وإرسال"
+
+#: includes/class-tcq-frontend.php:331
+msgid "Your quote request list"
+msgstr "قائمة طلب التسعير"
+
+#: includes/class-tcq-frontend.php:332
+msgid "Close quote list"
+msgstr "إغلاق قائمة التسعير"
+
+#: includes/class-tcq-frontend.php:339
+msgid "Selected vehicle (optional)"
+msgstr "السيارة المختارة (اختياري)"
+
+#: includes/class-tcq-frontend.php:340
+msgid "e.g. Renault Logan 2018 Manual"
+msgstr "مثال: رينو لوجان 2018 مانيوال"
+
+#: includes/class-tcq-frontend.php:346
+msgid "Review your message before sending"
+msgstr "راجع نص رسالتك قبل الإرسال"
+
+#: includes/class-tcq-frontend.php:349
+msgid "No data is sent to WhatsApp until you click the button below. Clicking opens WhatsApp with your prepared text so you can review and send it yourself — it does not record a purchase order or clear your list."
+msgstr "لا يتم إرسال أي بيانات إلى واتساب قبل ضغطك على الزر أدناه. الضغط يفتح واتساب بالنص المجهّز لتراجعه وترسله بنفسك — ولا يسجّل طلب شراء ولا يفرّغ قائمتك تلقائيًا."
+
+#: includes/class-tcq-frontend.php:354
+msgid "Copy the formatted message above and send it via the merchant’s preferred contact channel."
+msgstr "انسخ الرسالة المنسّقة أعلاه وأرسلها عبر وسيلة التواصل المعلنة لدى التاجر."
+
+#: includes/class-tcq-frontend.php:356
+msgid "Admin notice: add your WhatsApp number in Settings → Catalog Quotes to enable the WhatsApp button."
+msgstr "تنبيه للمسؤول: أضف رقم واتساب الدولي من «الإعدادات ← طلبات التسعير» لتفعيل زر واتساب."
+
+#: includes/class-tcq-frontend.php:365
+msgid "Open WhatsApp with this list"
+msgstr "فتح واتساب بهذه القائمة"
+
+#: includes/class-tcq-frontend.php:370
+msgid "Copy message"
+msgstr "نسخ الرسالة"
+
+#: includes/class-tcq-frontend.php:373
+msgid "Clear list"
+msgstr "تفريغ القائمة"
+
+#: includes/class-tcq-product-meta.php:27
+msgid "Catalog & Quote"
+msgstr "الكتالوج والتسعير"
+
+#: includes/class-tcq-product-meta.php:47
+msgid "e.g. piece, set, carton"
+msgstr "مثال: قطعة، طقم، كرتونة"
+
+#: includes/class-tcq-product-meta.php:49
+msgid "Unit attached to the requested quantity in the quote list and WhatsApp message."
+msgstr "الوحدة التي تظهر بجانب الكمية في قائمة التسعير ورسالة واتساب."
+
+#: includes/class-tcq-product-meta.php:57
+msgid "Pieces per unit (info)"
+msgstr "عدد القطع داخل الوحدة (توضيحي)"
+
+#: includes/class-tcq-product-meta.php:64
+msgid "Optional informational count inside one carton or pack (for example, 100 cups per carton). Never multiplied into the requested carton quantity."
+msgstr "عدد اختياري توضيحي لما بداخل الكرتونة (مثل 100 كوب/كرتونة). لا يتم ضربه أو خلطه بكمية الكراتين المطلوبة."
+
+#: includes/class-tcq-product-meta.php:72
+msgid "Minimum order quantity"
+msgstr "الحد الأدنى للطلب"
+
+#: includes/class-tcq-product-meta.php:79
+msgid "Minimum number of order units a customer can add to the quote list."
+msgstr "أقل عدد من وحدات الطلب يمكن للعميل إضافته."
+
+#: includes/class-tcq-product-meta.php:87
+msgid "Capacity / size label"
+msgstr "السعة / المقاس"
+
+#: includes/class-tcq-product-meta.php:88
+msgid "e.g. 12 oz (350 ml)"
+msgstr "مثال: 12 أونص (350 مل)"
+
+#: includes/class-tcq-product-meta.php:96
+msgid "Manufacturer / brand"
+msgstr "الشركة المصنّعة / العلامة"
+
+#: includes/class-tcq-product-meta.php:97
+msgid "e.g. Sample Aftermarket"
+msgstr "مثال: شركة تجريبية"
+
+#: includes/class-tcq-product-meta.php:105
+msgid "Custom button label"
+msgstr "نص مخصص لزر التسعير"
+
+#: includes/class-tcq-product-meta.php:106
+msgid "Leave blank to use default"
+msgstr "اتركه فارغًا لاستخدام النص الافتراضي"
+
+#: includes/class-tcq-product-meta.php:117
+#: includes/class-tcq-ymm.php:142
+#: includes/class-tcq-ymm.php:158
+msgid "Vehicle compatibility"
+msgstr "التوافق مع السيارات"
+
+#: includes/class-tcq-product-meta.php:120
+msgid "One verified compatibility tuple per line: Make|Model|Year|Optional note. Only exact entered combinations appear in the vehicle filter."
+msgstr "صف توافق واحد في كل سطر بالصيغة: الماركة|الموديل|السنة|ملاحظة اختيارية. تظهر في الفلتر العلاقات المدخلة فعليًا فقط."
+
+#: includes/class-tcq-settings.php:23
+msgid "Catalog Quotes"
+msgstr "طلبات التسعير"
+
+#: includes/class-tcq-settings.php:32
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/class-tcq-settings.php:62
+msgid "The WhatsApp number must contain 8 to 15 digits in international format (for example: 201000000000). It was not saved."
+msgstr "يجب أن يتكوّن رقم واتساب من 8 إلى 15 رقمًا بالصيغة الدولية (مثال: 201000000000). لم يتم حفظ الرقم."
+
+#: includes/class-tcq-settings.php:87
+msgid "Talab Catalog Quotes — Settings"
+msgstr "طلبات تسعير — طلب كتالوج — الإعدادات"
+
+#: includes/class-tcq-settings.php:91
+msgid "WooCommerce is currently inactive. Activate WooCommerce to display quote buttons, quick-order tables, and vehicle compatibility filters on your products."
+msgstr "إضافة WooCommerce غير مفعّلة حاليًا. فعّلها لإظهار أزرار التسعير وجداول الطلب السريع وفلتر السيارات على منتجاتك."
+
+#: includes/class-tcq-settings.php:97
+msgid "No WhatsApp number is configured yet. Visitors can still build a quote list and copy the formatted message text, while the “Open WhatsApp” button remains hidden until you enter a valid international number below."
+msgstr "لم يتم ضبط رقم واتساب بعد. يمكن للزائر بناء قائمة التسعير ونسخ الرسالة، بينما يبقى زر «فتح واتساب» مخفيًا حتى تدخل رقمًا دوليًا صالحًا أدناه."
+
+#: includes/class-tcq-settings.php:106
+msgid "WhatsApp number (international)"
+msgstr "رقم واتساب (بالصيغة الدولية)"
+
+#: includes/class-tcq-settings.php:110
+msgid "Digits only including country code, with no plus sign, spaces, or leading zeros (8–15 digits). Leave blank to disable the WhatsApp link and use copy-to-clipboard only."
+msgstr "أرقام فقط شاملة كود الدولة بدون علامة + أو مسافات أو أصفار بادئة (8–15 رقمًا). اتركه فارغًا للاكتفاء بنسخ الرسالة."
+
+#: includes/class-tcq-settings.php:115
+msgid "Store display mode"
+msgstr "وضع عرض المتجر"
+
+#: includes/class-tcq-settings.php:119
+msgid "Enable catalog-only mode (hide standard WooCommerce Add to Cart buttons)"
+msgstr "تفعيل وضع الكتالوج فقط (تعطيل أزرار الإضافة للسلة القياسية في ووكومرس)"
+
+#: includes/class-tcq-settings.php:124
+msgid "Replace all displayed prices with the “Price on request” label"
+msgstr "استبدال جميع الأسعار المعروضة بعبارة «السعر عند الطلب»"
+
+#: includes/class-tcq-settings.php:126
+msgid "Both options are off by default. Products with an empty price always show the “Price on request” label, while products priced at 0 continue to display 0."
+msgstr "كلا الخيارين معطّلان افتراضيًا. المنتجات ذات السعر الفارغ تعرض دائمًا «السعر عند الطلب»، بينما المنتجات المسعّرة بصفر (0) تستمر في عرض 0."
+
+#: includes/class-tcq-settings.php:131
+msgid "Optional item note"
+msgstr "ملاحظة اختيارية للصنف"
+
+#: includes/class-tcq-settings.php:135
+msgid "Allow shoppers to add a short optional note per item (such as a custom furniture width or vehicle trim)"
+msgstr "السماح للزائر بإضافة ملاحظة قصيرة لكل صنف (مثل مقاس أثاث خاص أو فئة السيارة)"
+
+#: includes/class-tcq-settings.php:142
+msgid "“Price on request” label"
+msgstr "نص «السعر عند الطلب»"
+
+#: includes/class-tcq-settings.php:151
+msgid "Default quote button label"
+msgstr "النص الافتراضي لزر التسعير"
+
+#: includes/class-tcq-settings.php:160
+msgid "Message opening line"
+msgstr "السطر الافتتاحي للرسالة"
+
+#: includes/class-tcq-settings.php:169
+msgid "Message closing line"
+msgstr "السطر الختامي للرسالة"
+
+#: includes/class-tcq-settings.php:180
+msgid "Available shortcodes"
+msgstr "الأكواد المختصرة المتاحة"
+
+#: includes/class-tcq-settings.php:182
+msgid "Cascading Make / Model / Year vehicle filter built strictly from your recorded product fitment rows."
+msgstr "فلتر متدرج للماركة والموديل والسنة يعتمد فقط على صفوف التوافق المسجّلة فعليًا على المنتجات."
+
+#: includes/class-tcq-settings.php:183
+msgid "Displays live WooCommerce products for a category slug with SKU, stock, and direct Add to Quote buttons."
+msgstr "يعرض منتجات ووكومرس الحية لتصنيف محدد مع الكود والتوافر وأزرار الإضافة لطلب التسعير."
+
+#: includes/class-tcq-settings.php:184
+msgid "Interactive desktop quick-order table (and compact mobile rows) with unit, pieces per carton, and minimum quantity."
+msgstr "جدول طلب سريع تفاعلي للكمبيوتر (وصفوف مختصرة على الموبايل) يعرض الوحدة وعدد القطع بالكرتونة والحد الأدنى."
+
+#: includes/class-tcq-settings.php:185
+msgid "Button that opens the visitor’s current quote list drawer."
+msgstr "زر يفتح لوحة قائمة التسعير الحالية للزائر."
+
+#: includes/class-tcq-shortcodes.php:32
+msgid "No vehicle compatibility records have been entered yet."
+msgstr "لم يتم إدخال بيانات توافق للسيارات بعد."
+
+#: includes/class-tcq-shortcodes.php:42
+msgid "Filter parts by vehicle"
+msgstr "تصفية القطع حسب السيارة"
+
+#: includes/class-tcq-shortcodes.php:45
+#: includes/class-tcq-ymm.php:161
+msgid "Make"
+msgstr "الماركة"
+
+#: includes/class-tcq-shortcodes.php:47
+msgid "Select make"
+msgstr "اختر الماركة"
+
+#: includes/class-tcq-shortcodes.php:55
+#: includes/class-tcq-ymm.php:162
+msgid "Model"
+msgstr "الموديل"
+
+#: includes/class-tcq-shortcodes.php:65
+#: includes/class-tcq-ymm.php:163
+msgid "Year"
+msgstr "السنة"
+
+#: includes/class-tcq-shortcodes.php:75
+msgid "Transmission / trim (optional)"
+msgstr "الفتيس / الفئة (اختياري)"
+
+#: includes/class-tcq-shortcodes.php:76
+msgid "e.g. Manual"
+msgstr "مثال: مانيوال"
+
+#: includes/class-tcq-shortcodes.php:80
+msgid "Filter parts"
+msgstr "تصفية القطع"
+
+#: includes/class-tcq-shortcodes.php:82
+msgid "Clear"
+msgstr "مسح"
+
+#: includes/class-tcq-shortcodes.php:86
+msgid "Only exact Make, Model, and Year combinations entered by the merchant are shown. Selected vehicle details are attached to your quote list."
+msgstr "تظهر فقط التركيبات الفعلية للماركة والموديل والسنة التي أدخلها التاجر، وتُرفق بيانات السيارة المختارة تلقائيًا بقائمة التسعير."
+
+#: includes/class-tcq-shortcodes.php:115
+msgid "No wholesale items found in this category yet."
+msgstr "لا توجد أصناف جملة في هذا التصنيف بعد."
+
+#: includes/class-tcq-shortcodes.php:122
+msgid "Enter carton counts below and add each item to your quote list. Pieces per carton stay separate from your ordered carton quantity."
+msgstr "أدخل عدد الكراتين المطلوبة وأضف كل صنف إلى قائمتك. عدد القطع داخل الكرتونة يبقى منفصلًا عن عدد الكراتين."
+
+#: includes/class-tcq-shortcodes.php:124
+msgid "Request wholesale price"
+msgstr "اطلب سعر الجملة"
+
+#: includes/class-tcq-shortcodes.php:133
+#: includes/class-tcq-shortcodes.php:153
+msgid "SKU"
+msgstr "الكود"
+
+#: includes/class-tcq-shortcodes.php:134
+#: includes/class-tcq-shortcodes.php:154
+msgid "Item"
+msgstr "الصنف"
+
+#: includes/class-tcq-shortcodes.php:137
+#: includes/class-tcq-shortcodes.php:162
+msgid "Pieces / carton"
+msgstr "القطع / كرتونة"
+
+#: includes/class-tcq-shortcodes.php:138
+#: includes/class-tcq-shortcodes.php:163
+msgid "Min. order"
+msgstr "الحد الأدنى"
+
+#: includes/class-tcq-shortcodes.php:140
+msgid "Action"
+msgstr "إجراء"
+
+#: includes/class-tcq-shortcodes.php:149
+msgid "carton"
+msgstr "كرتونة"
+
+#. translators: %s: Item name.
+#: includes/class-tcq-shortcodes.php:165
+#, php-format
+msgid "Quantity for %s"
+msgstr "كمية %s"
+
+#: includes/class-tcq-shortcodes.php:183
+msgid "Add to list"
+msgstr "أضف للقائمة"
+
+#: includes/class-tcq-shortcodes.php:183
+msgid "Unavailable"
+msgstr "غير متوفر"
+
+#: includes/class-tcq-shortcodes.php:234
+msgid "No matching items found for the selected filter or category."
+msgstr "لا توجد أصناف مطابقة للتصفية أو التصنيف المحدد."
+
+#. translators: 1: Vehicle label, 2: Matching item count.
+#: includes/class-tcq-shortcodes.php:247
+#, php-format
+msgid "Showing %2$d compatible item(s) for: %1$s"
+msgstr "عرض %2$d صنف مطابق للسيارة: %1$s"
+
+#: includes/class-tcq-shortcodes.php:270
+msgid "No image"
+msgstr "بدون صورة"
+
+#: includes/class-tcq-shortcodes.php:280
+msgid "In stock"
+msgstr "متوفر"
+
+#: includes/class-tcq-shortcodes.php:308
+msgid "Select options"
+msgstr "اختر المواصفات"
+
+#: includes/class-tcq-ymm.php:159
+msgid "Compatibility entries are supplied by the merchant. Please confirm your exact trim and transmission before final purchase."
+msgstr "بيانات التوافق مدخلة من التاجر. يرجى تأكيد الفئة وناقل الحركة قبل اعتماد الطلب."
+
+#: includes/class-tcq-ymm.php:164
+msgid "Note"
+msgstr "ملاحظة"
+
+#: talab-catalog-quotes.php:56
+msgid "Add to quote request"
+msgstr "أضف لطلب التسعير"
+
+#: talab-catalog-quotes.php:57
+msgid "Hello, I would like a price quote and availability confirmation for the following items:"
+msgstr "السلام عليكم، أحتاج عرض سعر وتأكيد توافر للأصناف التالية:"
+
+#: talab-catalog-quotes.php:58
+msgid "Please confirm availability, exact fit/options, and delivery time."
+msgstr "يرجى تأكيد التوافر والتوافق أو المواصفات ومدة التوصيل."

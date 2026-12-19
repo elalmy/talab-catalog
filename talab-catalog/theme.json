@@ -1,0 +1,454 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base background",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "surface",
+					"name": "Card surface",
+					"color": "#F4F6F9"
+				},
+				{
+					"slug": "contrast",
+					"name": "Main text",
+					"color": "#0D1B2A"
+				},
+				{
+					"slug": "muted",
+					"name": "Secondary text",
+					"color": "#475569"
+				},
+				{
+					"slug": "outline",
+					"name": "Borders and dividers",
+					"color": "#D5DCE5"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary color (brand)",
+					"color": "#0F2A4A"
+				},
+				{
+					"slug": "primary-dark",
+					"name": "Primary color on hover",
+					"color": "#091C33"
+				},
+				{
+					"slug": "secondary",
+					"name": "Secondary highlight",
+					"color": "#C2410C"
+				},
+				{
+					"slug": "accent",
+					"name": "Soft accent tint",
+					"color": "#E9EFF6"
+				},
+				{
+					"slug": "danger",
+					"name": "Alert and unavailable",
+					"color": "#B91C1C"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "840px",
+			"wideSize": "1240px"
+		},
+		"shadow": {
+			"defaultPresets": false,
+			"presets": [
+				{
+					"name": "Soft card shadow",
+					"slug": "card",
+					"shadow": "0 10px 26px -14px rgba(13, 27, 42, 0.14)"
+				},
+				{
+					"name": "Elevated panel shadow",
+					"slug": "elevated",
+					"shadow": "0 20px 44px -20px rgba(13, 27, 42, 0.2)"
+				}
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"spacingSizes": [
+				{ "slug": "20", "size": "0.5rem", "name": "Extra small" },
+				{ "slug": "30", "size": "0.875rem", "name": "Small" },
+				{ "slug": "40", "size": "1.25rem", "name": "Medium" },
+				{ "slug": "50", "size": "clamp(1.5rem, 3vw, 2.25rem)", "name": "Large" },
+				{ "slug": "60", "size": "clamp(2.25rem, 5vw, 3.5rem)", "name": "Spacious" },
+				{ "slug": "70", "size": "clamp(3rem, 7vw, 4.75rem)", "name": "Full section" }
+			],
+			"units": [ "px", "em", "rem", "vh", "vw", "%" ]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"fontFamily": "\"Cairo\", system-ui, -apple-system, \"Segoe UI\", Tahoma, sans-serif",
+					"name": "Cairo",
+					"slug": "cairo",
+					"fontFace": [
+						{
+							"fontFamily": "Cairo",
+							"fontStyle": "normal",
+							"fontWeight": "400 800",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/cairo-400-800-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "Cairo",
+							"fontStyle": "normal",
+							"fontWeight": "400 800",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/cairo-400-800-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						}
+					]
+				},
+				{
+					"fontFamily": "\"Tajawal\", system-ui, -apple-system, \"Segoe UI\", Tahoma, sans-serif",
+					"name": "Tajawal",
+					"slug": "tajawal",
+					"fontFace": [
+						{
+							"fontFamily": "Tajawal",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/tajawal-400-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "Tajawal",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/tajawal-400-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "Tajawal",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/tajawal-500-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "Tajawal",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/tajawal-500-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "Tajawal",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/tajawal-700-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "Tajawal",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/tajawal-700-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "Tajawal",
+							"fontStyle": "normal",
+							"fontWeight": "800",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/tajawal-800-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "Tajawal",
+							"fontStyle": "normal",
+							"fontWeight": "800",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/tajawal-800-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						}
+					]
+				},
+				{
+					"fontFamily": "\"IBM Plex Sans Arabic\", system-ui, -apple-system, \"Segoe UI\", Tahoma, sans-serif",
+					"name": "IBM Plex Sans Arabic",
+					"slug": "ibm-plex-arabic",
+					"fontFace": [
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-arabic-400-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-arabic-400-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-arabic-500-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-arabic-500-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-arabic-600-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-arabic-600-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-arabic-700-arabic.woff2" ],
+							"unicodeRange": "U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0030-0039"
+						},
+						{
+							"fontFamily": "IBM Plex Sans Arabic",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-arabic-700-latin.woff2" ],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "small",
+					"name": "Small",
+					"size": "0.875rem",
+					"fluid": false
+				},
+				{
+					"slug": "medium",
+					"name": "Regular",
+					"size": "1rem",
+					"fluid": { "min": "0.94rem", "max": "1.02rem" }
+				},
+				{
+					"slug": "large",
+					"name": "Large",
+					"size": "1.25rem",
+					"fluid": { "min": "1.12rem", "max": "1.3rem" }
+				},
+				{
+					"slug": "x-large",
+					"name": "Section heading",
+					"size": "1.8rem",
+					"fluid": { "min": "1.4rem", "max": "1.95rem" }
+				},
+				{
+					"slug": "xx-large",
+					"name": "Main heading",
+					"size": "2.45rem",
+					"fluid": { "min": "1.75rem", "max": "2.65rem" }
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--base)",
+			"text": "var(--wp--preset--color--contrast)"
+		},
+		"spacing": {
+			"blockGap": "1.2rem",
+			"padding": {
+				"top": "0px",
+				"right": "clamp(1rem, 3vw, 2rem)",
+				"bottom": "0px",
+				"left": "clamp(1rem, 3vw, 2rem)"
+			}
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--cairo)",
+			"fontSize": "var(--wp--preset--font-size--medium)",
+			"lineHeight": "1.7"
+		},
+		"elements": {
+			"heading": {
+				"color": {
+					"text": "var(--wp--preset--color--contrast)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cairo)",
+					"fontWeight": "800",
+					"lineHeight": "1.32"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xx-large)"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-large)"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--large)"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--primary)"
+				},
+				"typography": {
+					"textDecoration": "none"
+				},
+				":hover": {
+					"color": {
+						"text": "var(--wp--preset--color--primary-dark)"
+					},
+					"typography": {
+						"textDecoration": "underline"
+					}
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--primary)",
+					"text": "var(--wp--preset--color--base)"
+				},
+				"border": {
+					"radius": "10px"
+				},
+				"spacing": {
+					"padding": {
+						"top": "0.78rem",
+						"right": "1.55rem",
+						"bottom": "0.78rem",
+						"left": "1.55rem"
+					}
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cairo)",
+					"fontWeight": "700",
+					"fontSize": "var(--wp--preset--font-size--medium)",
+					"lineHeight": "1.3"
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--primary-dark)",
+						"text": "var(--wp--preset--color--base)"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--large)",
+					"fontWeight": "800"
+				},
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--contrast)"
+						},
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--small)",
+					"fontWeight": "600"
+				}
+			},
+			"core/separator": {
+				"color": {
+					"text": "var(--wp--preset--color--outline)"
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Full catalog header",
+			"area": "header"
+		},
+		{
+			"name": "header-campaign",
+			"title": "Campaign header (minimal)",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Full catalog footer",
+			"area": "footer"
+		},
+		{
+			"name": "footer-minimal",
+			"title": "Minimal footer",
+			"area": "footer"
+		}
+	],
+	"customTemplates": [
+		{
+			"name": "page-catalog",
+			"title": "Catalog page (full header and footer)",
+			"postTypes": [ "page" ]
+		},
+		{
+			"name": "page-campaign",
+			"title": "Campaign showcase (minimal header)",
+			"postTypes": [ "page" ]
+		}
+	]
+}
