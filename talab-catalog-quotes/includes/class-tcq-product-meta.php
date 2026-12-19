@@ -16,9 +16,9 @@ class TCQ_Product_Meta {
 		add_action( 'woocommerce_product_data_panels', array( __CLASS__, 'render_product_panel' ) );
 		add_action( 'woocommerce_admin_process_product_object', array( __CLASS__, 'save_product_meta' ) );
 
-		// Ensure product search queries also match SKU (including variation SKUs).
+		// Ensure product search queries also match SKU safely without regex rewriting.
 		add_filter( 'posts_join', array( __CLASS__, 'search_sku_join' ), 10, 2 );
-		add_filter( 'posts_where', array( __CLASS__, 'search_sku_where' ), 10, 2 );
+		add_filter( 'posts_search', array( __CLASS__, 'search_sku_clause' ), 9, 2 );
 		add_filter( 'posts_distinct', array( __CLASS__, 'search_sku_distinct' ), 10, 2 );
 	}
 
@@ -234,20 +234,50 @@ class TCQ_Product_Meta {
 		return $join;
 	}
 
-	public static function search_sku_where( $where, $query ) {
+	/**
+	 * Extends WP_Query's search clause with a prepared SKU LIKE predicate.
+	 *
+	 * Wraps the entire core search predicate from posts_search instead of matching
+	 * user-controlled SQL with a regex, avoiding both preg_replace backreference
+	 * expansion ($0 / \0) and premature truncation on ")" characters in the query.
+	 *
+	 * @param string   $search Existing SQL search clause.
+	 * @param WP_Query $query  Current query instance.
+	 * @return string
+	 */
+	public static function search_sku_clause( $search, $query ) {
 		global $wpdb;
-		if ( ! self::is_product_search( $query ) ) {
-			return $where;
+		if ( ! self::is_product_search( $query ) || ! is_string( $search ) ) {
+			return $search;
 		}
-		$term = trim( (string) $query->get( 's' ) );
-		$like = '%' . $wpdb->esc_like( $term ) . '%';
-		$cond = $wpdb->prepare( ' OR (tcq_sku_meta.meta_value LIKE %s)', $like );
 
-		$pattern = '/\(\s*' . preg_quote( $wpdb->posts, '/' ) . '\.post_title\s+LIKE\s+[^\)]+\)/';
-		if ( preg_match( $pattern, $where ) ) {
-			$where = preg_replace( $pattern, '$0' . $cond, $where, 1 );
+		$trimmed = trim( $search );
+		if ( 0 !== strpos( $trimmed, 'AND (' ) ) {
+			return $search;
 		}
-		return $where;
+
+		$term = trim( (string) $query->get( 's' ) );
+		if ( '' === $term ) {
+			return $search;
+		}
+
+		$like = '%' . $wpdb->esc_like( $term ) . '%';
+		$cond = $wpdb->prepare( '(tcq_sku_meta.meta_value LIKE %s)', $like );
+		if ( ! is_string( $cond ) || '' === $cond ) {
+			return $search;
+		}
+
+		// Keep WordPress's trailing post_password guard outside the OR group for logged-out users.
+		$pwd_clause = "AND ({$wpdb->posts}.post_password = '')";
+		$has_pwd    = false;
+		$pwd_len    = strlen( $pwd_clause );
+		if ( strlen( $trimmed ) > $pwd_len && substr( $trimmed, -$pwd_len ) === $pwd_clause ) {
+			$has_pwd = true;
+			$trimmed = rtrim( substr( $trimmed, 0, -$pwd_len ) );
+		}
+
+		$inner = ltrim( substr( $trimmed, 4 ) ); // Strip exact leading "AND ".
+		return ' AND ((' . $inner . ') OR ' . $cond . ')' . ( $has_pwd ? ' ' . $pwd_clause : '' ) . ' ';
 	}
 
 	public static function search_sku_distinct( $distinct, $query ) {
