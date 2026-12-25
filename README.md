@@ -7,7 +7,7 @@ A lightweight, Arabic-first WordPress block theme for product catalogs and busin
 ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4)
 [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
 
-**[Product page (AR)](https://ahmed-abdelhamed.com/talab-catalog/)** · **[All my products](https://ahmed-abdelhamed.com/products/)** · **[Sibling theme: Talab Mubasher](https://ahmed-abdelhamed.com/en/talab-mubasher/)**
+**[Product page](https://ahmed-abdelhamed.com/en/talab-catalog/)** · **[All my products](https://ahmed-abdelhamed.com/en/products/)** · **[Sibling theme: Talab Mubasher](https://ahmed-abdelhamed.com/en/talab-mubasher/)**
 
 <img src="talab-catalog/screenshot.png" alt="Talab Catalog — طلب كتالوج">
 
@@ -65,6 +65,7 @@ Quote lists, specialized vehicle filters, and WhatsApp message preparation belon
 
 - يعمل القالب منفردًا ببلوكات كتالوج يدوية، ويتكامل مع WooCommerce عند تفعيله.
 - تجميع الأصناف وتجهيز رسالة التسعير على واتساب يحتاجان إلى إضافة متوافقة مستقلة (مرفقة إضافة اختيارية منفصلة باسم `Talab Catalog Quotes` خارج ملف ZIP القالب).
+- [الصفحة الرسمية والشرح: طلب كتالوج](https://ahmed-abdelhamed.com/talab-catalog/)
 - راجع دليل الإعداد الكامل في [docs/setup-ar.md](docs/setup-ar.md) وتقرير الاختبار في [docs/qa-report.md](docs/qa-report.md).
 
 </div>
